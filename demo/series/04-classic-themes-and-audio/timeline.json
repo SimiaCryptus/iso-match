@@ -3,8 +3,8 @@
   "slug": "04-classic-themes-and-audio",
   "title": "Episode 4 — Classic Mode, Themes & Keyboard Flow",
   "projectName": "IsoMatch",
-  "generatedAt": "2026-12-16T23:41:53.702Z",
-  "clockOriginEpochMs": 1797464445341,
+  "generatedAt": "2026-12-17T04:32:12.636Z",
+  "clockOriginEpochMs": 1797481864467,
   "viewport": {
     "width": 1440,
     "height": 1000
@@ -13,26 +13,26 @@
     "videoRelPath": "video.mp4",
     "srtRelPath": "video.srt",
     "vttRelPath": "video.vtt",
-    "durationMs": 62880,
-    "rawVideoDurationMs": 62360
+    "durationMs": 62760,
+    "rawVideoDurationMs": 62240
   },
   "segments": {
     "introSplash": {
-      "startMs": 3,
-      "endMs": 2546,
-      "durationMs": 2543,
+      "startMs": 2,
+      "endMs": 2502,
+      "durationMs": 2500,
       "label": "Classic Mode, Themes & Audio"
     },
     "gameplay": {
-      "startMs": 2546,
-      "endMs": 58507,
-      "durationMs": 55961,
+      "startMs": 2502,
+      "endMs": 58420,
+      "durationMs": 55918,
       "label": "gameplay"
     },
     "outroSplash": {
-      "startMs": 58507,
-      "endMs": 62407,
-      "durationMs": 3900,
+      "startMs": 58420,
+      "endMs": 62296,
+      "durationMs": 3876,
       "label": "Explore IsoMatch · 3D Spatial Matching"
     },
     "sections": [
@@ -40,8 +40,8 @@
         "title": "Episode 4: Classic monochrome mode, live Cognotik themes, audio toggle, and keyboard shortcuts",
         "status": "passed",
         "startMs": 0,
-        "endMs": 62409,
-        "durationMs": 62488
+        "endMs": 62298,
+        "durationMs": 62361
       }
     ]
   },
@@ -49,17 +49,17 @@
     {
       "kind": "splash_intro",
       "label": "Classic Mode, Themes & Audio",
-      "startMs": 3,
-      "endMs": 2546,
+      "startMs": 2,
+      "endMs": 2502,
       "box": {
-        "x": 165.1,
-        "y": 326.1,
-        "width": 1109.7,
-        "height": 369.8,
-        "normX": 0.1147,
-        "normY": 0.3261,
-        "normWidth": 0.7706,
-        "normHeight": 0.3698
+        "x": 166.1,
+        "y": 328.5,
+        "width": 1107.8,
+        "height": 369.2,
+        "normX": 0.1154,
+        "normY": 0.3285,
+        "normWidth": 0.7693,
+        "normHeight": 0.3692
       },
       "data": {
         "badge": "Episode 4",
@@ -73,13 +73,13 @@
         "theme": "system"
       },
       "id": 1,
-      "durationMs": 2543
+      "durationMs": 2500
     },
     {
       "kind": "narration",
       "label": "cue-1",
-      "startMs": 2809,
-      "endMs": 11529,
+      "startMs": 2721,
+      "endMs": 11441,
       "durationMs": 8720,
       "data": {
         "cueIndex": 1,
@@ -92,8 +92,8 @@
     {
       "kind": "narration",
       "label": "cue-2",
-      "startMs": 11989,
-      "endMs": 21189,
+      "startMs": 11894,
+      "endMs": 21094,
       "durationMs": 9200,
       "data": {
         "cueIndex": 2,
@@ -106,8 +106,8 @@
     {
       "kind": "click",
       "label": "btn-classic",
-      "startMs": 12657,
-      "endMs": 13099,
+      "startMs": 12536,
+      "endMs": 12964,
       "point": {
         "x": 1129.6,
         "y": 22.9,
@@ -132,16 +132,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 11989
+        "glideStartMs": 11895
       },
       "id": 4,
-      "durationMs": 442
+      "durationMs": 428
     },
     {
       "kind": "screenshot",
       "label": "classic-monochrome",
-      "startMs": 13185,
-      "endMs": 13362,
+      "startMs": 13045,
+      "endMs": 13178,
       "data": {
         "slug": "classic-monochrome",
         "narrative": "Classic mode removes color cues and pauses spin for pure monochrome mental rotation.",
@@ -149,13 +149,13 @@
         "index": 1
       },
       "id": 5,
-      "durationMs": 177
+      "durationMs": 133
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 13796,
-      "endMs": 13972,
+      "startMs": 13604,
+      "endMs": 13776,
       "point": {
         "x": 607.3,
         "y": 170.4,
@@ -164,34 +164,34 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 13372
+        "glideStartMs": 13190
       },
       "id": 6,
-      "durationMs": 176
+      "durationMs": 172
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 14395,
-      "endMs": 14651,
+      "startMs": 14196,
+      "endMs": 14458,
       "point": {
-        "x": 1058.3,
-        "y": 405.7,
-        "normX": 0.7349,
-        "normY": 0.4057
+        "x": 832.8,
+        "y": 170.4,
+        "normX": 0.5783,
+        "normY": 0.1704
       },
       "data": {
         "button": "left",
-        "glideStartMs": 13982
+        "glideStartMs": 13785
       },
       "id": 7,
-      "durationMs": 256
+      "durationMs": 262
     },
     {
       "kind": "click",
       "label": "btn-classic",
-      "startMs": 15340,
-      "endMs": 15642,
+      "startMs": 15104,
+      "endMs": 15392,
       "point": {
         "x": 1140,
         "y": 22.9,
@@ -216,16 +216,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 14658
+        "glideStartMs": 14463
       },
       "id": 8,
-      "durationMs": 302
+      "durationMs": 288
     },
     {
       "kind": "click",
       "label": "btn-spin",
-      "startMs": 16375,
-      "endMs": 16651,
+      "startMs": 16104,
+      "endMs": 16381,
       "point": {
         "x": 1207.5,
         "y": 22.9,
@@ -250,16 +250,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 15701
+        "glideStartMs": 15441
       },
       "id": 9,
-      "durationMs": 276
+      "durationMs": 277
     },
     {
       "kind": "narration",
       "label": "cue-3",
-      "startMs": 21644,
-      "endMs": 31724,
+      "startMs": 21551,
+      "endMs": 31631,
       "durationMs": 10080,
       "data": {
         "cueIndex": 3,
@@ -272,8 +272,8 @@
     {
       "kind": "screenshot",
       "label": "theme-newgame-light",
-      "startMs": 22231,
-      "endMs": 22434,
+      "startMs": 22132,
+      "endMs": 22340,
       "data": {
         "slug": "theme-newgame-light",
         "narrative": "New Game light theme with high-contrast daylight canvas rendering.",
@@ -281,49 +281,49 @@
         "index": 2
       },
       "id": 11,
-      "durationMs": 203
+      "durationMs": 208
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 22855,
-      "endMs": 23019,
+      "startMs": 22752,
+      "endMs": 22929,
       "point": {
         "x": 381.8,
-        "y": 405.7,
+        "y": 170.4,
         "normX": 0.2651,
-        "normY": 0.4057
+        "normY": 0.1704
       },
       "data": {
         "button": "left",
-        "glideStartMs": 22464
+        "glideStartMs": 22357
       },
       "id": 12,
-      "durationMs": 164
+      "durationMs": 177
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 23452,
-      "endMs": 23688,
+      "startMs": 23353,
+      "endMs": 23604,
       "point": {
-        "x": 832.8,
-        "y": 405.7,
-        "normX": 0.5783,
-        "normY": 0.4057
+        "x": 1058.3,
+        "y": 170.4,
+        "normX": 0.7349,
+        "normY": 0.1704
       },
       "data": {
         "button": "left",
-        "glideStartMs": 23026
+        "glideStartMs": 22936
       },
       "id": 13,
-      "durationMs": 236
+      "durationMs": 251
     },
     {
       "kind": "narration",
       "label": "cue-4",
-      "startMs": 32179,
-      "endMs": 41219,
+      "startMs": 32085,
+      "endMs": 41125,
       "durationMs": 9040,
       "data": {
         "cueIndex": 4,
@@ -336,8 +336,8 @@
     {
       "kind": "screenshot",
       "label": "theme-synthwave",
-      "startMs": 32948,
-      "endMs": 33131,
+      "startMs": 32854,
+      "endMs": 33050,
       "data": {
         "slug": "theme-synthwave",
         "narrative": "Synthwave theme with vibrant neon accents and dark stage backdrop.",
@@ -345,13 +345,13 @@
         "index": 3
       },
       "id": 15,
-      "durationMs": 183
+      "durationMs": 196
     },
     {
       "kind": "screenshot",
       "label": "theme-jungle-biome",
-      "startMs": 33902,
-      "endMs": 34066,
+      "startMs": 33820,
+      "endMs": 34027,
       "data": {
         "slug": "theme-jungle-biome",
         "narrative": "Jungle Biome theme re-coloring both UI chrome and 3D lighting.",
@@ -359,13 +359,13 @@
         "index": 4
       },
       "id": 16,
-      "durationMs": 164
+      "durationMs": 207
     },
     {
       "kind": "narration",
       "label": "cue-5",
-      "startMs": 41673,
-      "endMs": 49913,
+      "startMs": 41581,
+      "endMs": 49821,
       "durationMs": 8240,
       "data": {
         "cueIndex": 5,
@@ -378,8 +378,8 @@
     {
       "kind": "click",
       "label": "btn-sound",
-      "startMs": 42363,
-      "endMs": 42682,
+      "startMs": 42277,
+      "endMs": 42595,
       "point": {
         "x": 1372.8,
         "y": 22.9,
@@ -404,16 +404,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 41723
+        "glideStartMs": 41638
       },
       "id": 18,
-      "durationMs": 319
+      "durationMs": 318
     },
     {
       "kind": "click",
       "label": "btn-sound",
-      "startMs": 43395,
-      "endMs": 43668,
+      "startMs": 43300,
+      "endMs": 43570,
       "point": {
         "x": 1372.8,
         "y": 22.9,
@@ -438,49 +438,49 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 42688
+        "glideStartMs": 42608
       },
       "id": 19,
-      "durationMs": 273
+      "durationMs": 270
     },
     {
       "kind": "key",
       "label": "ArrowRight",
-      "startMs": 43673,
-      "endMs": 43888,
+      "startMs": 43580,
+      "endMs": 43792,
       "data": {
         "key": "ArrowRight"
       },
       "id": 20,
-      "durationMs": 215
+      "durationMs": 212
     },
     {
       "kind": "key",
       "label": "ArrowDown",
-      "startMs": 43888,
-      "endMs": 44099,
+      "startMs": 43792,
+      "endMs": 44008,
       "data": {
         "key": "ArrowDown"
       },
       "id": 21,
-      "durationMs": 211
+      "durationMs": 216
     },
     {
       "kind": "key",
       "label": "n",
-      "startMs": 44099,
-      "endMs": 44433,
+      "startMs": 44008,
+      "endMs": 44343,
       "data": {
         "key": "n"
       },
       "id": 22,
-      "durationMs": 334
+      "durationMs": 335
     },
     {
       "kind": "narration",
       "label": "cue-6",
-      "startMs": 50366,
-      "endMs": 58046,
+      "startMs": 50276,
+      "endMs": 57956,
       "durationMs": 7680,
       "data": {
         "cueIndex": 6,
@@ -493,8 +493,8 @@
     {
       "kind": "splash_outro",
       "label": "Explore IsoMatch · 3D Spatial Matching",
-      "startMs": 58507,
-      "endMs": 62407,
+      "startMs": 58420,
+      "endMs": 62296,
       "box": {
         "x": 167.2,
         "y": 242.8,
@@ -522,7 +522,7 @@
         }
       },
       "id": 24,
-      "durationMs": 3900
+      "durationMs": 3876
     }
   ]
 }

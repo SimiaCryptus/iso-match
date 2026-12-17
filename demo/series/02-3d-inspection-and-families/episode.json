@@ -3,7 +3,7 @@
   "slug": "02-3d-inspection-and-families",
   "title": "Episode 2 — 3D Inspection & Four Shape Families",
   "projectName": "IsoMatch",
-  "generatedAt": "2026-12-16T23:39:05.933Z",
+  "generatedAt": "2026-12-17T04:29:55.929Z",
   "theme": "mainMenu",
   "stats": {
     "sectionsTotal": 1,
@@ -18,7 +18,7 @@
     "ttsProvider": "elevenlabs",
     "ttsVoice": "eVbXsk380msCd98VvvmQ",
     "ttsModel": "eleven_v4",
-    "durationSec": 62.56,
+    "durationSec": 62.44,
     "cueCount": 6
   },
   "timelineRelPath": "timeline.json",
@@ -52,7 +52,7 @@
           "alt": "Mixed mode combining 3D Blocks, Faceted Crystals, and Geometric shapes on one grid."
         }
       ],
-      "durationMs": 62214
+      "durationMs": 62040
     }
   ]
 }
