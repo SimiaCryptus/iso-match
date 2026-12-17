@@ -1,24 +1,24 @@
 1
-00:00:02,711 --> 00:00:10,151
+00:00:02,729 --> 00:00:10,169
 Every 3D tile in IsoMatch renders live in real time — and you are never stuck guessing from a single awkward angle.
 
 2
-00:00:10,606 --> 00:00:18,926
+00:00:10,627 --> 00:00:18,947
 Pause auto-spin with the Spin toggle, then click and drag right on any sculpture to turn it freely in your hands before locking in the match.
 
 3
-00:00:19,382 --> 00:00:29,542
+00:00:19,407 --> 00:00:29,567
 Switch the figure family to Crystals for sharp, faceted polyhedra with crisp directional shading. Dragging any gem lets you inspect its faces from every side.
 
 4
-00:00:29,996 --> 00:00:38,476
+00:00:30,025 --> 00:00:38,505
 Geometric mode deals flat parametric vector medallions that spin smoothly in two dimensions, training fast rotational symmetry spotting.
 
 5
-00:00:38,933 --> 00:00:47,493
+00:00:38,964 --> 00:00:47,524
 Want everything at once? Mixed mode blends 3D blocks, faceted crystals, and geometric emblems onto a single lively board.
 
 6
-00:00:47,955 --> 00:00:57,635
+00:00:47,981 --> 00:00:57,661
 Four visual worlds, one unified matching engine. Next, we put a stopwatch on it with Sprint, Blitz, Zen, and mirror-image decoys.
 

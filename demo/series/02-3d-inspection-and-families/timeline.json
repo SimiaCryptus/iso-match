@@ -3,8 +3,8 @@
   "slug": "02-3d-inspection-and-families",
   "title": "Episode 2 — 3D Inspection & Four Shape Families",
   "projectName": "IsoMatch",
-  "generatedAt": "2026-12-17T04:29:55.927Z",
-  "clockOriginEpochMs": 1797481728242,
+  "generatedAt": "2026-12-17T13:52:36.814Z",
+  "clockOriginEpochMs": 1797515489224,
   "viewport": {
     "width": 1440,
     "height": 1000
@@ -13,26 +13,26 @@
     "videoRelPath": "video.mp4",
     "srtRelPath": "video.srt",
     "vttRelPath": "video.vtt",
-    "durationMs": 62440,
-    "rawVideoDurationMs": 61920
+    "durationMs": 62480,
+    "rawVideoDurationMs": 61960
   },
   "segments": {
     "introSplash": {
-      "startMs": 4,
-      "endMs": 2500,
-      "durationMs": 2496,
+      "startMs": 2,
+      "endMs": 2497,
+      "durationMs": 2495,
       "label": "3D Inspection & Shape Families"
     },
     "gameplay": {
-      "startMs": 2500,
-      "endMs": 58095,
-      "durationMs": 55595,
+      "startMs": 2497,
+      "endMs": 58130,
+      "durationMs": 55633,
       "label": "gameplay"
     },
     "outroSplash": {
-      "startMs": 58095,
-      "endMs": 61973,
-      "durationMs": 3878,
+      "startMs": 58130,
+      "endMs": 62015,
+      "durationMs": 3885,
       "label": "Explore IsoMatch · 3D Spatial Matching"
     },
     "sections": [
@@ -40,8 +40,8 @@
         "title": "Episode 2: Pause auto-spin, drag-to-inspect tiles, and cycle all four figure families",
         "status": "passed",
         "startMs": 0,
-        "endMs": 61974,
-        "durationMs": 62040
+        "endMs": 62016,
+        "durationMs": 62084
       }
     ]
   },
@@ -49,8 +49,8 @@
     {
       "kind": "splash_intro",
       "label": "3D Inspection & Shape Families",
-      "startMs": 4,
-      "endMs": 2500,
+      "startMs": 2,
+      "endMs": 2497,
       "box": {
         "x": 166.1,
         "y": 311,
@@ -73,13 +73,13 @@
         "theme": "system"
       },
       "id": 1,
-      "durationMs": 2496
+      "durationMs": 2495
     },
     {
       "kind": "narration",
       "label": "cue-1",
-      "startMs": 2711,
-      "endMs": 10151,
+      "startMs": 2729,
+      "endMs": 10169,
       "durationMs": 7440,
       "data": {
         "cueIndex": 1,
@@ -92,8 +92,8 @@
     {
       "kind": "narration",
       "label": "cue-2",
-      "startMs": 10606,
-      "endMs": 18926,
+      "startMs": 10627,
+      "endMs": 18947,
       "durationMs": 8320,
       "data": {
         "cueIndex": 2,
@@ -106,8 +106,8 @@
     {
       "kind": "click",
       "label": "btn-spin",
-      "startMs": 11268,
-      "endMs": 11620,
+      "startMs": 11294,
+      "endMs": 11678,
       "point": {
         "x": 1202.3,
         "y": 22.9,
@@ -132,16 +132,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 10606
+        "glideStartMs": 10628
       },
       "id": 4,
-      "durationMs": 352
+      "durationMs": 384
     },
     {
       "kind": "drag",
       "label": "#board .tile[data-index=\"3\"]",
-      "startMs": 11991,
-      "endMs": 13168,
+      "startMs": 12090,
+      "endMs": 13345,
       "from": {
         "x": 998.5,
         "y": 181.6,
@@ -177,16 +177,16 @@
           0.85,
           0.3
         ],
-        "glideStartMs": 11641
+        "glideStartMs": 11706
       },
       "id": 5,
-      "durationMs": 1177
+      "durationMs": 1255
     },
     {
       "kind": "drag",
       "label": "#board .tile[data-index=\"3\"]",
-      "startMs": 13840,
-      "endMs": 14977,
+      "startMs": 14033,
+      "endMs": 15274,
       "from": {
         "x": 1126.6,
         "y": 134.9,
@@ -222,16 +222,16 @@
           0.25,
           0.72
         ],
-        "glideStartMs": 13463
+        "glideStartMs": 13644
       },
       "id": 6,
-      "durationMs": 1137
+      "durationMs": 1241
     },
     {
       "kind": "screenshot",
       "label": "drag-inspect-voxels",
-      "startMs": 15266,
-      "endMs": 15409,
+      "startMs": 15570,
+      "endMs": 15714,
       "data": {
         "slug": "drag-inspect-voxels",
         "narrative": "Auto-spin paused to manually grab and rotate a 3D voxel cluster in place.",
@@ -239,13 +239,13 @@
         "index": 1
       },
       "id": 7,
-      "durationMs": 143
+      "durationMs": 144
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 15831,
-      "endMs": 16012,
+      "startMs": 16122,
+      "endMs": 16300,
       "point": {
         "x": 1058.3,
         "y": 168.4,
@@ -254,16 +254,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 15416
+        "glideStartMs": 15724
       },
       "id": 8,
-      "durationMs": 181
+      "durationMs": 178
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 16446,
-      "endMs": 16702,
+      "startMs": 16744,
+      "endMs": 17004,
       "point": {
         "x": 1058.3,
         "y": 405.7,
@@ -272,16 +272,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 16021
+        "glideStartMs": 16313
       },
       "id": 9,
-      "durationMs": 256
+      "durationMs": 260
     },
     {
       "kind": "click",
       "label": "btn-spin",
-      "startMs": 17361,
-      "endMs": 17659,
+      "startMs": 17695,
+      "endMs": 18007,
       "point": {
         "x": 1207.5,
         "y": 22.9,
@@ -306,16 +306,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 16702
+        "glideStartMs": 17004
       },
       "id": 10,
-      "durationMs": 298
+      "durationMs": 312
     },
     {
       "kind": "narration",
       "label": "cue-3",
-      "startMs": 19382,
-      "endMs": 29542,
+      "startMs": 19407,
+      "endMs": 29567,
       "durationMs": 10160,
       "data": {
         "cueIndex": 3,
@@ -328,8 +328,8 @@
     {
       "kind": "select",
       "label": "select-family",
-      "startMs": 19382,
-      "endMs": 20427,
+      "startMs": 19407,
+      "endMs": 20507,
       "point": {
         "x": 772.1,
         "y": 22.9,
@@ -356,37 +356,37 @@
         "value": "polyhedra"
       },
       "id": 12,
-      "durationMs": 1045
+      "durationMs": 1100
     },
     {
       "kind": "drag",
-      "label": "#board .tile[data-index=\"1\"]",
-      "startMs": 20872,
-      "endMs": 22063,
+      "label": "#board .tile[data-index=\"0\"]",
+      "startMs": 20973,
+      "endMs": 22340,
       "from": {
-        "x": 543.2,
+        "x": 317.7,
         "y": 170.4,
-        "normX": 0.3772,
+        "normX": 0.2206,
         "normY": 0.1704
       },
       "to": {
-        "x": 675.6,
+        "x": 450.1,
         "y": 152.5,
-        "normX": 0.4691,
+        "normX": 0.3125,
         "normY": 0.1525
       },
       "box": {
-        "x": 500.5,
+        "x": 275,
         "y": 58.8,
         "width": 213.5,
         "height": 223.3,
-        "normX": 0.3476,
+        "normX": 0.191,
         "normY": 0.0588,
         "normWidth": 0.1483,
         "normHeight": 0.2233
       },
       "target": {
-        "selector": "#board .tile[data-index=\"1\"]",
+        "selector": "#board .tile[data-index=\"0\"]",
         "tag": "canvas"
       },
       "data": {
@@ -398,16 +398,16 @@
           0.82,
           0.42
         ],
-        "glideStartMs": 20502
+        "glideStartMs": 20601
       },
       "id": 13,
-      "durationMs": 1191
+      "durationMs": 1367
     },
     {
       "kind": "screenshot",
       "label": "crystals-family",
-      "startMs": 22358,
-      "endMs": 22514,
+      "startMs": 22634,
+      "endMs": 22787,
       "data": {
         "slug": "crystals-family",
         "narrative": "Faceted Crystals mode featuring rotating 3D polyhedra with directional lighting.",
@@ -415,49 +415,49 @@
         "index": 2
       },
       "id": 14,
-      "durationMs": 156
-    },
-    {
-      "kind": "click",
-      "label": "point-click",
-      "startMs": 22960,
-      "endMs": 23113,
-      "point": {
-        "x": 607.3,
-        "y": 168.4,
-        "normX": 0.4217,
-        "normY": 0.1684
-      },
-      "data": {
-        "button": "left",
-        "glideStartMs": 22522
-      },
-      "id": 15,
       "durationMs": 153
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 23560,
-      "endMs": 23799,
+      "startMs": 23238,
+      "endMs": 23396,
       "point": {
         "x": 381.8,
-        "y": 641,
+        "y": 168.4,
         "normX": 0.2651,
-        "normY": 0.641
+        "normY": 0.1684
       },
       "data": {
         "button": "left",
-        "glideStartMs": 23120
+        "glideStartMs": 22796
+      },
+      "id": 15,
+      "durationMs": 158
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 23838,
+      "endMs": 24090,
+      "point": {
+        "x": 832.8,
+        "y": 170.4,
+        "normX": 0.5783,
+        "normY": 0.1704
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 23409
       },
       "id": 16,
-      "durationMs": 239
+      "durationMs": 252
     },
     {
       "kind": "narration",
       "label": "cue-4",
-      "startMs": 29996,
-      "endMs": 38476,
+      "startMs": 30025,
+      "endMs": 38505,
       "durationMs": 8480,
       "data": {
         "cueIndex": 4,
@@ -470,8 +470,8 @@
     {
       "kind": "select",
       "label": "select-family",
-      "startMs": 29997,
-      "endMs": 31050,
+      "startMs": 30025,
+      "endMs": 31112,
       "point": {
         "x": 772.1,
         "y": 22.9,
@@ -498,13 +498,13 @@
         "value": "svg"
       },
       "id": 18,
-      "durationMs": 1053
+      "durationMs": 1087
     },
     {
       "kind": "screenshot",
       "label": "geometric-family",
-      "startMs": 31113,
-      "endMs": 31291,
+      "startMs": 31194,
+      "endMs": 31385,
       "data": {
         "slug": "geometric-family",
         "narrative": "Geometric mode with crisp parametric SVG medallions spinning in 2D.",
@@ -512,49 +512,49 @@
         "index": 3
       },
       "id": 19,
-      "durationMs": 178
+      "durationMs": 191
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 31696,
-      "endMs": 31867,
+      "startMs": 31818,
+      "endMs": 31995,
       "point": {
         "x": 607.3,
-        "y": 170.4,
-        "normX": 0.4217,
-        "normY": 0.1704
-      },
-      "data": {
-        "button": "left",
-        "glideStartMs": 31310
-      },
-      "id": 20,
-      "durationMs": 171
-    },
-    {
-      "kind": "click",
-      "label": "point-click",
-      "startMs": 32286,
-      "endMs": 32533,
-      "point": {
-        "x": 381.8,
         "y": 405.7,
-        "normX": 0.2651,
+        "normX": 0.4217,
         "normY": 0.4057
       },
       "data": {
         "button": "left",
-        "glideStartMs": 31880
+        "glideStartMs": 31412
+      },
+      "id": 20,
+      "durationMs": 177
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 32419,
+      "endMs": 32665,
+      "point": {
+        "x": 381.8,
+        "y": 641,
+        "normX": 0.2651,
+        "normY": 0.641
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 32009
       },
       "id": 21,
-      "durationMs": 247
+      "durationMs": 246
     },
     {
       "kind": "narration",
       "label": "cue-5",
-      "startMs": 38933,
-      "endMs": 47493,
+      "startMs": 38964,
+      "endMs": 47524,
       "durationMs": 8560,
       "data": {
         "cueIndex": 5,
@@ -567,8 +567,8 @@
     {
       "kind": "select",
       "label": "select-family",
-      "startMs": 38934,
-      "endMs": 39985,
+      "startMs": 38964,
+      "endMs": 40038,
       "point": {
         "x": 772.1,
         "y": 22.9,
@@ -595,13 +595,13 @@
         "value": "mixed"
       },
       "id": 23,
-      "durationMs": 1051
+      "durationMs": 1074
     },
     {
       "kind": "screenshot",
       "label": "mixed-family",
-      "startMs": 40056,
-      "endMs": 40256,
+      "startMs": 40110,
+      "endMs": 40312,
       "data": {
         "slug": "mixed-family",
         "narrative": "Mixed mode combining 3D Blocks, Faceted Crystals, and Geometric shapes on one grid.",
@@ -609,85 +609,85 @@
         "index": 4
       },
       "id": 24,
-      "durationMs": 200
+      "durationMs": 202
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 40685,
-      "endMs": 40856,
-      "point": {
-        "x": 381.8,
-        "y": 170.4,
-        "normX": 0.2651,
-        "normY": 0.1704
-      },
-      "data": {
-        "button": "left",
-        "glideStartMs": 40267
-      },
-      "id": 25,
-      "durationMs": 171
-    },
-    {
-      "kind": "click",
-      "label": "point-click",
-      "startMs": 41294,
-      "endMs": 41501,
-      "point": {
-        "x": 832.8,
-        "y": 405.7,
-        "normX": 0.5783,
-        "normY": 0.4057
-      },
-      "data": {
-        "button": "left",
-        "glideStartMs": 40864
-      },
-      "id": 26,
-      "durationMs": 207
-    },
-    {
-      "kind": "click",
-      "label": "point-click",
-      "startMs": 41945,
-      "endMs": 42119,
-      "point": {
-        "x": 832.8,
-        "y": 170.4,
-        "normX": 0.5783,
-        "normY": 0.1704
-      },
-      "data": {
-        "button": "left",
-        "glideStartMs": 41522
-      },
-      "id": 27,
-      "durationMs": 174
-    },
-    {
-      "kind": "click",
-      "label": "point-click",
-      "startMs": 42545,
-      "endMs": 42789,
+      "startMs": 40761,
+      "endMs": 40938,
       "point": {
         "x": 1058.3,
-        "y": 405.7,
+        "y": 170.4,
         "normX": 0.7349,
+        "normY": 0.1704
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 40331
+      },
+      "id": 25,
+      "durationMs": 177
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 41386,
+      "endMs": 41589,
+      "point": {
+        "x": 607.3,
+        "y": 405.7,
+        "normX": 0.4217,
         "normY": 0.4057
       },
       "data": {
         "button": "left",
-        "glideStartMs": 42127
+        "glideStartMs": 40959
+      },
+      "id": 26,
+      "durationMs": 203
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 42062,
+      "endMs": 42237,
+      "point": {
+        "x": 832.8,
+        "y": 170.4,
+        "normX": 0.5783,
+        "normY": 0.1704
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 41620
+      },
+      "id": 27,
+      "durationMs": 175
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 42682,
+      "endMs": 42924,
+      "point": {
+        "x": 607.3,
+        "y": 641,
+        "normX": 0.4217,
+        "normY": 0.641
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 42248
       },
       "id": 28,
-      "durationMs": 244
+      "durationMs": 242
     },
     {
       "kind": "narration",
       "label": "cue-6",
-      "startMs": 47955,
-      "endMs": 57635,
+      "startMs": 47981,
+      "endMs": 57661,
       "durationMs": 9680,
       "data": {
         "cueIndex": 6,
@@ -700,17 +700,17 @@
     {
       "kind": "splash_outro",
       "label": "Explore IsoMatch · 3D Spatial Matching",
-      "startMs": 58095,
-      "endMs": 61973,
+      "startMs": 58130,
+      "endMs": 62015,
       "box": {
-        "x": 167.2,
-        "y": 242.8,
-        "width": 1105.6,
-        "height": 545.3,
-        "normX": 0.1161,
-        "normY": 0.2428,
-        "normWidth": 0.7678,
-        "normHeight": 0.5453
+        "x": 168.4,
+        "y": 245.9,
+        "width": 1103.2,
+        "height": 544.2,
+        "normX": 0.1169,
+        "normY": 0.2459,
+        "normWidth": 0.7661,
+        "normHeight": 0.5442
       },
       "data": {
         "heading": "Explore IsoMatch · 3D Spatial Matching",
@@ -729,7 +729,7 @@
         }
       },
       "id": 30,
-      "durationMs": 3878
+      "durationMs": 3885
     }
   ]
 }

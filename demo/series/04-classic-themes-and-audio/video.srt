@@ -1,24 +1,24 @@
 1
-00:00:02,721 --> 00:00:11,441
+00:00:02,785 --> 00:00:11,505
 Beyond speed modes and shape families, IsoMatch includes a purist Classic mode, live perceptual themes, and full keyboard accessibility.
 
 2
-00:00:11,894 --> 00:00:21,094
+00:00:11,962 --> 00:00:21,162
 Toggle Classic mode with the C key to strip away color hints and freeze auto-spin — turning every board into a pure monochrome mental-rotation test.
 
 3
-00:00:21,551 --> 00:00:31,631
+00:00:21,621 --> 00:00:31,701
 IsoMatch syncs with the site-wide theme palette. Switch to the bright New Game light theme and every 3D canvas immediately re-renders for crisp daylight contrast.
 
 4
-00:00:32,085 --> 00:00:41,125
+00:00:32,160 --> 00:00:41,200
 Jump to Synthwave for glowing arcade energy, or Jungle Biome for deep emerald calm — all powered by perceptual color tokens.
 
 5
-00:00:41,581 --> 00:00:49,821
+00:00:41,660 --> 00:00:49,900
 Toggle procedural audio with the sound button, navigate tiles with arrow keys, or deal a fresh board anytime by pressing N.
 
 6
-00:00:50,276 --> 00:00:57,956
+00:00:50,359 --> 00:00:58,039
 That wraps our tour of IsoMatch — zero installs, shareable seeds, and endless 3D spatial puzzles right in your browser.
 
