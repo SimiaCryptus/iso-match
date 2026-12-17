@@ -1,0 +1,67 @@
+{
+  "projectName": "IsoMatch",
+  "tagline": "Spot matching twins in a grid of spinning 3D block sculptures, faceted crystals, and geometric shapes rotated in plain sight.",
+  "repoUrl": "games.cognotik.com/games/iso-match/",
+  "outputPath": "../demo.mp4",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "theme": {
+    "canvas": "#0f1116",
+    "surface": "#191c25",
+    "brand": "#7aa2ff",
+    "accent": "#ff8442",
+    "text": "#e0e5ed",
+    "textMuted": "#a0a5ac"
+  },
+  "intro": {
+    "durationSec": 3.2,
+    "eyebrow": "Cognotik Games",
+    "title": "IsoMatch",
+    "subtitle": "Spot rotated twins in 3D voxels, crystals, and shapes.",
+    "badges": ["3D Voxels & Crystals", "Drag-to-Spin", "Chiral Decoys"]
+  },
+  "outro": {
+    "durationSec": 3.8,
+    "heading": "Play IsoMatch",
+    "subtitle": "Play free in your browser — zero installs, shareable seeds, open source on GitHub.",
+    "url": "games.cognotik.com/games/iso-match/",
+    "cta": "Play Now"
+  },
+  "defaults": {
+    "trimMode": "gameplay",
+    "maxDurationSec": 19,
+    "playbackRate": 1.0,
+    "hasAudio": true,
+    "showChapterBanner": true,
+    "chapterBannerDurationSec": 3.0,
+    "showCallouts": true,
+    "maxCalloutsPerClip": 2
+  },
+  "clips": [
+    {
+      "slug": "01-core-matching",
+      "label": "Face-Up 3D Matching & Combos",
+      "offsetSec": 0.2,
+      "maxDurationSec": 19.2
+    },
+    {
+      "slug": "02-3d-inspection-and-families",
+      "label": "Hands-On 3D Inspection & Crystals",
+      "offsetSec": 8.1,
+      "maxDurationSec": 19.2
+    },
+    {
+      "slug": "03-modes-difficulty-and-chiral",
+      "label": "Blitz 60s & +10s Clear Bonus",
+      "offsetSec": 18.1,
+      "maxDurationSec": 10.1
+    },
+    {
+      "slug": "04-classic-themes-and-audio",
+      "label": "Live ThemeCAD Palettes",
+      "offsetSec": 19.0,
+      "maxDurationSec": 19.8
+    }
+  ]
+}

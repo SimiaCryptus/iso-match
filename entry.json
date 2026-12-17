@@ -1,0 +1,13 @@
+{
+  "id": "iso-match",
+  "title": "IsoMatch",
+  "tags": ["Puzzle & Math", "3D & Voxel", "Arcade & Rhythm"],
+  "category": "game",
+  "href": "index.html",
+  "readme": "COGNOTIK.md",
+  "thumbnail": "logo.svg",
+  "section": "games",
+  "icon": "IM",
+  "launchLabel": "Open IsoMatch",
+  "pitch": "Spot matching twins in a grid of spinning 3D block sculptures, faceted crystals, and geometric shapes rotated in plain sight. Race the clock, chain combos, and clear the board."
+}

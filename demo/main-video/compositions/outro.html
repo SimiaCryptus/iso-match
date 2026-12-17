@@ -1,0 +1,79 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background:
+        radial-gradient(
+          circle at 75% 25%,
+          color-mix(in oklch, var(--brandColor, #7aa2ff) 24%, transparent),
+          transparent 48%
+        ),
+        radial-gradient(
+          circle at 25% 78%,
+          color-mix(in oklch, var(--accentColor, #ff8442) 18%, transparent),
+          transparent 48%
+        ),
+        var(--bgCanvas, #0f1116);
+      font-family: Inter, sans-serif;
+      color: var(--textColor, #e0e5ed);
+    }
+    .outro-card {
+      text-align: center;
+      max-width: 1240px;
+      padding: 64px;
+    }
+    .outro-heading {
+      margin: 0 0 18px;
+      font-size: 80px;
+      font-weight: 900;
+      letter-spacing: -0.025em;
+      color: #f4f7fc;
+    }
+    .outro-sub {
+      margin: 0 0 32px;
+      font-size: 28px;
+      color: var(--textMuted, #a0a5ac);
+    }
+    .outro-url {
+      display: inline-block;
+      padding: 16px 34px;
+      border-radius: 999px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--bgCanvas, #0f1116);
+      background: var(--brandColor, #7aa2ff);
+    }
+  </style>
+  <div id="root" data-composition-id="outro" data-width="1920" data-height="1080">
+    <div class="outro-card">
+      <h1 class="outro-heading" id="outro-heading">Play IsoMatch</h1>
+      <p class="outro-sub" id="outro-sub"></p>
+      <div class="outro-url" id="outro-url"></div>
+    </div>
+  </div>
+  <script>
+    const vars = window.__hyperframes?.getVariables?.() || {};
+    if (vars.heading) document.getElementById('outro-heading').textContent = vars.heading;
+    if (vars.subtitle) document.getElementById('outro-sub').textContent = vars.subtitle;
+    if (vars.url) document.getElementById('outro-url').textContent = vars.url;
+
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo(
+      '.outro-card',
+      { opacity: 0.9, y: 20, scale: 0.97 },
+      { opacity: 1, y: 0, scale: 1, duration: 0.42, ease: 'power3.out' },
+      0.02
+    ).fromTo(
+      '#outro-url',
+      { opacity: 0, scale: 0.92 },
+      { opacity: 1, scale: 1, duration: 0.35, ease: 'back.out(1.6)' },
+      0.28
+    );
+    window.__timelines['outro'] = tl;
+  </script>
+</template>

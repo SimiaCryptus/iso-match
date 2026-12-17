@@ -1,0 +1,9 @@
+{
+  "v": 1,
+  "provider": "elevenlabs",
+  "voice": "eVbXsk380msCd98VvvmQ",
+  "model": "eleven_v4",
+  "text": "Toggle Classic mode with the C key to strip away color hints and freeze auto-spin — turning every board into a pure monochrome mental-rotation test.",
+  "durationMs": 9200,
+  "createdAt": "2026-12-16T23:40:34.736Z"
+}

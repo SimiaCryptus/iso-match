@@ -1,0 +1,9 @@
+{
+  "v": 1,
+  "provider": "elevenlabs",
+  "voice": "eVbXsk380msCd98VvvmQ",
+  "model": "eleven_v4",
+  "text": "IsoMatch syncs with the site-wide theme palette. Switch to the bright New Game light theme and every 3D canvas immediately re-renders for crisp daylight contrast.",
+  "durationMs": 10080,
+  "createdAt": "2026-12-16T23:40:37.496Z"
+}

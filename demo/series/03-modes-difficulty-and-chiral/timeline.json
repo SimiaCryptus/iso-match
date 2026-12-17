@@ -1,0 +1,926 @@
+{
+  "schemaVersion": 1,
+  "slug": "03-modes-difficulty-and-chiral",
+  "title": "Episode 3 — Modes, Difficulty & Mirror Decoys",
+  "projectName": "IsoMatch",
+  "generatedAt": "2026-12-16T23:40:29.422Z",
+  "clockOriginEpochMs": 1797464359545,
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "video": {
+    "videoRelPath": "video.mp4",
+    "srtRelPath": "video.srt",
+    "vttRelPath": "video.vtt",
+    "durationMs": 63400,
+    "rawVideoDurationMs": 62880
+  },
+  "segments": {
+    "introSplash": {
+      "startMs": 2,
+      "endMs": 2516,
+      "durationMs": 2514,
+      "label": "Modes, Difficulty & Mirror Decoys"
+    },
+    "gameplay": {
+      "startMs": 2516,
+      "endMs": 59081,
+      "durationMs": 56565,
+      "label": "gameplay"
+    },
+    "outroSplash": {
+      "startMs": 59081,
+      "endMs": 62984,
+      "durationMs": 3903,
+      "label": "Explore IsoMatch · 3D Spatial Matching"
+    },
+    "sections": [
+      {
+        "title": "Episode 3: Sprint completion, Blitz +10s bonus, Zen mode, and chiral decoy difficulty",
+        "status": "passed",
+        "startMs": 0,
+        "endMs": 62986,
+        "durationMs": 63062
+      }
+    ]
+  },
+  "events": [
+    {
+      "kind": "splash_intro",
+      "label": "Modes, Difficulty & Mirror Decoys",
+      "startMs": 2,
+      "endMs": 2516,
+      "box": {
+        "x": 165.1,
+        "y": 326.1,
+        "width": 1109.7,
+        "height": 369.8,
+        "normX": 0.1147,
+        "normY": 0.3261,
+        "normWidth": 0.7706,
+        "normHeight": 0.3698
+      },
+      "data": {
+        "badge": "Episode 3",
+        "title": "Modes, Difficulty & Mirror Decoys",
+        "subtitle": "Race Sprint & Blitz 60s, unwind in Zen, and brave chiral reflections.",
+        "commands": [
+          "Sprint",
+          "Blitz 60s",
+          "Very Hard"
+        ],
+        "theme": "system"
+      },
+      "id": 1,
+      "durationMs": 2514
+    },
+    {
+      "kind": "narration",
+      "label": "cue-1",
+      "startMs": 2708,
+      "endMs": 10228,
+      "durationMs": 7520,
+      "data": {
+        "cueIndex": 1,
+        "text": "IsoMatch scales from relaxed elementary puzzles to relentless mirror-image gauntlets across three distinct play modes.",
+        "mode": "say",
+        "provider": "elevenlabs"
+      },
+      "id": 2
+    },
+    {
+      "kind": "narration",
+      "label": "cue-2",
+      "startMs": 10690,
+      "endMs": 19810,
+      "durationMs": 9120,
+      "data": {
+        "cueIndex": 2,
+        "text": "In Sprint mode, race the stopwatch to clear every pair on the board. Chain all six pairs on Grade three for a clean sweep and a shareable seed summary.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 3
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 11178,
+      "endMs": 11308,
+      "point": {
+        "x": 310.5,
+        "y": 523.4,
+        "normX": 0.2156,
+        "normY": 0.5234
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 10719
+      },
+      "id": 4,
+      "durationMs": 130
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 11842,
+      "endMs": 11981,
+      "point": {
+        "x": 856.5,
+        "y": 523.4,
+        "normX": 0.5948,
+        "normY": 0.5234
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 11321
+      },
+      "id": 5,
+      "durationMs": 139
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 12506,
+      "endMs": 12619,
+      "point": {
+        "x": 583.5,
+        "y": 523.4,
+        "normX": 0.4052,
+        "normY": 0.5234
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 11997
+      },
+      "id": 6,
+      "durationMs": 113
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 13115,
+      "endMs": 13254,
+      "point": {
+        "x": 1129.5,
+        "y": 523.4,
+        "normX": 0.7844,
+        "normY": 0.5234
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 12631
+      },
+      "id": 7,
+      "durationMs": 139
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 13793,
+      "endMs": 13908,
+      "point": {
+        "x": 856.5,
+        "y": 209.6,
+        "normX": 0.5948,
+        "normY": 0.2096
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 13269
+      },
+      "id": 8,
+      "durationMs": 115
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 14422,
+      "endMs": 14558,
+      "point": {
+        "x": 310.5,
+        "y": 837.1,
+        "normX": 0.2156,
+        "normY": 0.8371
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 13924
+      },
+      "id": 9,
+      "durationMs": 136
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 15034,
+      "endMs": 15148,
+      "point": {
+        "x": 310.5,
+        "y": 209.6,
+        "normX": 0.2156,
+        "normY": 0.2096
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 14565
+      },
+      "id": 10,
+      "durationMs": 114
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 15609,
+      "endMs": 15743,
+      "point": {
+        "x": 583.5,
+        "y": 837.1,
+        "normX": 0.4052,
+        "normY": 0.8371
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 15157
+      },
+      "id": 11,
+      "durationMs": 134
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 16224,
+      "endMs": 16329,
+      "point": {
+        "x": 1129.5,
+        "y": 209.6,
+        "normX": 0.7844,
+        "normY": 0.2096
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 15750
+      },
+      "id": 12,
+      "durationMs": 105
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 16840,
+      "endMs": 16978,
+      "point": {
+        "x": 856.5,
+        "y": 837.1,
+        "normX": 0.5948,
+        "normY": 0.8371
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 16336
+      },
+      "id": 13,
+      "durationMs": 138
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 17451,
+      "endMs": 17555,
+      "point": {
+        "x": 583.5,
+        "y": 209.6,
+        "normX": 0.4052,
+        "normY": 0.2096
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 16987
+      },
+      "id": 14,
+      "durationMs": 104
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 18026,
+      "endMs": 18165,
+      "point": {
+        "x": 1129.5,
+        "y": 837.1,
+        "normX": 0.7844,
+        "normY": 0.8371
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 17562
+      },
+      "id": 15,
+      "durationMs": 139
+    },
+    {
+      "kind": "screenshot",
+      "label": "sprint-summary",
+      "startMs": 18481,
+      "endMs": 18685,
+      "data": {
+        "slug": "sprint-summary",
+        "narrative": "Sprint completion summary showing score, clear time, 100% accuracy, and Share Board.",
+        "imageRelPath": "screenshots/01-sprint-summary.png",
+        "index": 1
+      },
+      "id": 16,
+      "durationMs": 204
+    },
+    {
+      "kind": "click",
+      "label": "btn-close-summary",
+      "startMs": 20388,
+      "endMs": 20741,
+      "point": {
+        "x": 896.6,
+        "y": 626.2,
+        "normX": 0.6227,
+        "normY": 0.6262
+      },
+      "box": {
+        "x": 868.3,
+        "y": 611.3,
+        "width": 56.7,
+        "height": 29.8,
+        "normX": 0.603,
+        "normY": 0.6113,
+        "normWidth": 0.0394,
+        "normHeight": 0.0298
+      },
+      "target": {
+        "tag": "button",
+        "id": "btn-close-summary",
+        "className": "ctrl-btn",
+        "text": "Close"
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 19389
+      },
+      "id": 17,
+      "durationMs": 353
+    },
+    {
+      "kind": "narration",
+      "label": "cue-3",
+      "startMs": 20749,
+      "endMs": 30189,
+      "durationMs": 9440,
+      "data": {
+        "cueIndex": 3,
+        "text": "Switch to Blitz sixty seconds for arcade pressure. Clearing a full board flashes a ten-second time bonus and deals a fresh grid without breaking your streak.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 18
+    },
+    {
+      "kind": "select",
+      "label": "select-mode",
+      "startMs": 20750,
+      "endMs": 21834,
+      "point": {
+        "x": 873.6,
+        "y": 22.9,
+        "normX": 0.6067,
+        "normY": 0.0229
+      },
+      "box": {
+        "x": 829.6,
+        "y": 8,
+        "width": 88,
+        "height": 29.8,
+        "normX": 0.5761,
+        "normY": 0.008,
+        "normWidth": 0.0611,
+        "normHeight": 0.0298
+      },
+      "target": {
+        "tag": "select",
+        "id": "select-mode",
+        "ariaLabel": "Game mode",
+        "text": "Sprint Blitz 60s Zen"
+      },
+      "data": {
+        "value": "blitz"
+      },
+      "id": 19,
+      "durationMs": 1084
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 22345,
+      "endMs": 22452,
+      "point": {
+        "x": 310.5,
+        "y": 209.6,
+        "normX": 0.2156,
+        "normY": 0.2096
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 21903
+      },
+      "id": 20,
+      "durationMs": 107
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 22911,
+      "endMs": 23049,
+      "point": {
+        "x": 583.5,
+        "y": 209.6,
+        "normX": 0.4052,
+        "normY": 0.2096
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 22459
+      },
+      "id": 21,
+      "durationMs": 138
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 23518,
+      "endMs": 23625,
+      "point": {
+        "x": 310.5,
+        "y": 523.4,
+        "normX": 0.2156,
+        "normY": 0.5234
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 23055
+      },
+      "id": 22,
+      "durationMs": 107
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 24130,
+      "endMs": 24269,
+      "point": {
+        "x": 1129.5,
+        "y": 523.4,
+        "normX": 0.7844,
+        "normY": 0.5234
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 23633
+      },
+      "id": 23,
+      "durationMs": 139
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 24752,
+      "endMs": 24858,
+      "point": {
+        "x": 856.5,
+        "y": 523.4,
+        "normX": 0.5948,
+        "normY": 0.5234
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 24282
+      },
+      "id": 24,
+      "durationMs": 106
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 25330,
+      "endMs": 25467,
+      "point": {
+        "x": 310.5,
+        "y": 837.1,
+        "normX": 0.2156,
+        "normY": 0.8371
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 24873
+      },
+      "id": 25,
+      "durationMs": 137
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 25952,
+      "endMs": 26061,
+      "point": {
+        "x": 1129.5,
+        "y": 209.6,
+        "normX": 0.7844,
+        "normY": 0.2096
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 25474
+      },
+      "id": 26,
+      "durationMs": 109
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 26566,
+      "endMs": 26699,
+      "point": {
+        "x": 583.5,
+        "y": 837.1,
+        "normX": 0.4052,
+        "normY": 0.8371
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 26068
+      },
+      "id": 27,
+      "durationMs": 133
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 27200,
+      "endMs": 27303,
+      "point": {
+        "x": 583.5,
+        "y": 523.4,
+        "normX": 0.4052,
+        "normY": 0.5234
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 26710
+      },
+      "id": 28,
+      "durationMs": 103
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 27778,
+      "endMs": 27914,
+      "point": {
+        "x": 856.5,
+        "y": 837.1,
+        "normX": 0.5948,
+        "normY": 0.8371
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 27314
+      },
+      "id": 29,
+      "durationMs": 136
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 28390,
+      "endMs": 28493,
+      "point": {
+        "x": 856.5,
+        "y": 209.6,
+        "normX": 0.5948,
+        "normY": 0.2096
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 27921
+      },
+      "id": 30,
+      "durationMs": 103
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 28981,
+      "endMs": 29118,
+      "point": {
+        "x": 1129.5,
+        "y": 837.1,
+        "normX": 0.7844,
+        "normY": 0.8371
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 28502
+      },
+      "id": 31,
+      "durationMs": 137
+    },
+    {
+      "kind": "screenshot",
+      "label": "blitz-bonus-toast",
+      "startMs": 29131,
+      "endMs": 29235,
+      "data": {
+        "slug": "blitz-bonus-toast",
+        "narrative": "Blitz 60s awards a +10s Bonus toast and immediately deals the next board.",
+        "imageRelPath": "screenshots/02-blitz-bonus-toast.png",
+        "index": 2
+      },
+      "id": 32,
+      "durationMs": 104
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 29928,
+      "endMs": 30102,
+      "point": {
+        "x": 310.5,
+        "y": 209.6,
+        "normX": 0.2156,
+        "normY": 0.2096
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 29444
+      },
+      "id": 33,
+      "durationMs": 174
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 30578,
+      "endMs": 30814,
+      "point": {
+        "x": 583.5,
+        "y": 523.4,
+        "normX": 0.4052,
+        "normY": 0.5234
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 30115
+      },
+      "id": 34,
+      "durationMs": 236
+    },
+    {
+      "kind": "narration",
+      "label": "cue-4",
+      "startMs": 30825,
+      "endMs": 37705,
+      "durationMs": 6880,
+      "data": {
+        "cueIndex": 4,
+        "text": "Need a breather? Zen mode removes the countdown entirely so you can inspect shapes and match at your own pace.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 35
+    },
+    {
+      "kind": "select",
+      "label": "select-mode",
+      "startMs": 30825,
+      "endMs": 31906,
+      "point": {
+        "x": 873.6,
+        "y": 22.9,
+        "normX": 0.6067,
+        "normY": 0.0229
+      },
+      "box": {
+        "x": 829.6,
+        "y": 8,
+        "width": 88,
+        "height": 29.8,
+        "normX": 0.5761,
+        "normY": 0.008,
+        "normWidth": 0.0611,
+        "normHeight": 0.0298
+      },
+      "target": {
+        "tag": "select",
+        "id": "select-mode",
+        "ariaLabel": "Game mode",
+        "text": "Sprint Blitz 60s Zen"
+      },
+      "data": {
+        "value": "zen"
+      },
+      "id": 36,
+      "durationMs": 1081
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 32439,
+      "endMs": 32605,
+      "point": {
+        "x": 310.5,
+        "y": 209.6,
+        "normX": 0.2156,
+        "normY": 0.2096
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 31987
+      },
+      "id": 37,
+      "durationMs": 166
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 33095,
+      "endMs": 33334,
+      "point": {
+        "x": 583.5,
+        "y": 523.4,
+        "normX": 0.4052,
+        "normY": 0.5234
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 32618
+      },
+      "id": 38,
+      "durationMs": 239
+    },
+    {
+      "kind": "screenshot",
+      "label": "zen-mode",
+      "startMs": 33345,
+      "endMs": 33558,
+      "data": {
+        "slug": "zen-mode",
+        "narrative": "Zen mode removes the countdown pressure for relaxed untimed matching.",
+        "imageRelPath": "screenshots/03-zen-mode.png",
+        "index": 3
+      },
+      "id": 39,
+      "durationMs": 213
+    },
+    {
+      "kind": "narration",
+      "label": "cue-5",
+      "startMs": 38161,
+      "endMs": 48161,
+      "durationMs": 10000,
+      "data": {
+        "cueIndex": 5,
+        "text": "Crank difficulty up to Very Hard or Insane and IsoMatch activates mirror decoys — uniform shading and left-handed reflections that never match their twins.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 40
+    },
+    {
+      "kind": "select",
+      "label": "select-difficulty",
+      "startMs": 38161,
+      "endMs": 39308,
+      "point": {
+        "x": 1007.1,
+        "y": 22.9,
+        "normX": 0.6994,
+        "normY": 0.0229
+      },
+      "box": {
+        "x": 923.6,
+        "y": 8,
+        "width": 167,
+        "height": 29.8,
+        "normX": 0.6414,
+        "normY": 0.008,
+        "normWidth": 0.116,
+        "normHeight": 0.0298
+      },
+      "target": {
+        "tag": "select",
+        "id": "select-difficulty",
+        "ariaLabel": "Difficulty",
+        "text": "Grade 3 Grade 4 Grade 5 Grade 6 Grade 7 Grade 8 Grade 9 Grade 10 (Normal) Hard V"
+      },
+      "data": {
+        "value": "very-hard"
+      },
+      "id": 41,
+      "durationMs": 1147
+    },
+    {
+      "kind": "screenshot",
+      "label": "chiral-very-hard",
+      "startMs": 39732,
+      "endMs": 39908,
+      "data": {
+        "slug": "chiral-very-hard",
+        "narrative": "Very Hard difficulty enables the Mirror Decoys banner and uniform-shaded 30-tile board.",
+        "imageRelPath": "screenshots/04-chiral-very-hard.png",
+        "index": 4
+      },
+      "id": 42,
+      "durationMs": 176
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 40387,
+      "endMs": 40575,
+      "point": {
+        "x": 270,
+        "y": 170.3,
+        "normX": 0.1875,
+        "normY": 0.1703
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 39923
+      },
+      "id": 43,
+      "durationMs": 188
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 41071,
+      "endMs": 41319,
+      "point": {
+        "x": 450,
+        "y": 170.3,
+        "normX": 0.3125,
+        "normY": 0.1703
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 40584
+      },
+      "id": 44,
+      "durationMs": 248
+    },
+    {
+      "kind": "narration",
+      "label": "cue-6",
+      "startMs": 48617,
+      "endMs": 58617,
+      "durationMs": 10000,
+      "data": {
+        "cueIndex": 6,
+        "text": "Whether you want a thirty-second sprint or a chiral brain-bender, every setup is one click away. Up next, Classic monochrome mode and site-wide themes.",
+        "mode": "say",
+        "provider": "elevenlabs"
+      },
+      "id": 45
+    },
+    {
+      "kind": "splash_outro",
+      "label": "Explore IsoMatch · 3D Spatial Matching",
+      "startMs": 59081,
+      "endMs": 62984,
+      "box": {
+        "x": 167.2,
+        "y": 242.8,
+        "width": 1105.6,
+        "height": 545.4,
+        "normX": 0.1161,
+        "normY": 0.2428,
+        "normWidth": 0.7678,
+        "normHeight": 0.5454
+      },
+      "data": {
+        "heading": "Explore IsoMatch · 3D Spatial Matching",
+        "repoUrl": "https://games.cognotik.com/games/iso-match/",
+        "installCmd": "python3 -m http.server 8766",
+        "theme": "mainMenu",
+        "qrBox": {
+          "x": 949,
+          "y": 375.8,
+          "width": 252.7,
+          "height": 279.4,
+          "normX": 0.659,
+          "normY": 0.3758,
+          "normWidth": 0.1755,
+          "normHeight": 0.2794
+        }
+      },
+      "id": 46,
+      "durationMs": 3903
+    }
+  ]
+}

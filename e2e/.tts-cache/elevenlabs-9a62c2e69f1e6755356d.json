@@ -1,0 +1,9 @@
+{
+  "v": 1,
+  "provider": "elevenlabs",
+  "voice": "eVbXsk380msCd98VvvmQ",
+  "model": "eleven_v4",
+  "text": "Pick two non-matching sculptures and the tiles flash red, resetting your streak and docking twenty-five points.",
+  "durationMs": 6560,
+  "createdAt": "2026-12-16T23:36:04.401Z"
+}

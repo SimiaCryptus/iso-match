@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "projectName": "IsoMatch",
+  "generatedAt": "2026-12-16T23:41:59.733Z",
+  "episodes": [
+    {
+      "slug": "01-core-matching",
+      "title": "Episode 1 — Face-Up 3D Matching & Combos",
+      "duration": "60.0s",
+      "durationSec": 59.96,
+      "provider": "elevenlabs",
+      "cueCount": 6,
+      "hasVideo": true,
+      "hasSrt": true,
+      "hasVtt": true,
+      "hasReport": true,
+      "hasManifest": true,
+      "hasTimeline": true
+    },
+    {
+      "slug": "02-3d-inspection-and-families",
+      "title": "Episode 2 — 3D Inspection & Four Shape Families",
+      "duration": "62.6s",
+      "durationSec": 62.56,
+      "provider": "elevenlabs",
+      "cueCount": 6,
+      "hasVideo": true,
+      "hasSrt": true,
+      "hasVtt": true,
+      "hasReport": true,
+      "hasManifest": true,
+      "hasTimeline": true
+    },
+    {
+      "slug": "03-modes-difficulty-and-chiral",
+      "title": "Episode 3 — Modes, Difficulty & Mirror Decoys",
+      "duration": "63.4s",
+      "durationSec": 63.4,
+      "provider": "elevenlabs",
+      "cueCount": 6,
+      "hasVideo": true,
+      "hasSrt": true,
+      "hasVtt": true,
+      "hasReport": true,
+      "hasManifest": true,
+      "hasTimeline": true
+    },
+    {
+      "slug": "04-classic-themes-and-audio",
+      "title": "Episode 4 — Classic Mode, Themes & Keyboard Flow",
+      "duration": "62.9s",
+      "durationSec": 62.88,
+      "provider": "elevenlabs",
+      "cueCount": 6,
+      "hasVideo": true,
+      "hasSrt": true,
+      "hasVtt": true,
+      "hasReport": true,
+      "hasManifest": true,
+      "hasTimeline": true
+    }
+  ]
+}

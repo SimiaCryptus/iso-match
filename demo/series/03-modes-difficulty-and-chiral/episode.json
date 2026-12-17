@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "slug": "03-modes-difficulty-and-chiral",
+  "title": "Episode 3 — Modes, Difficulty & Mirror Decoys",
+  "projectName": "IsoMatch",
+  "generatedAt": "2026-12-16T23:40:29.424Z",
+  "theme": "mainMenu",
+  "stats": {
+    "sectionsTotal": 1,
+    "sectionsPassed": 1,
+    "sectionsFailed": 0,
+    "screenshots": 4
+  },
+  "video": {
+    "videoRelPath": "video.mp4",
+    "srtRelPath": "video.srt",
+    "vttRelPath": "video.vtt",
+    "ttsProvider": "elevenlabs",
+    "ttsVoice": "eVbXsk380msCd98VvvmQ",
+    "ttsModel": "eleven_v4",
+    "durationSec": 63.4,
+    "cueCount": 6
+  },
+  "timelineRelPath": "timeline.json",
+  "sections": [
+    {
+      "title": "Episode 3: Sprint completion, Blitz +10s bonus, Zen mode, and chiral decoy difficulty",
+      "status": "passed",
+      "entries": [
+        {
+          "kind": "screenshot",
+          "text": "Sprint completion summary showing score, clear time, 100% accuracy, and Share Board.",
+          "imageRelPath": "screenshots/01-sprint-summary.png",
+          "alt": "Sprint completion summary showing score, clear time, 100% accuracy, and Share Board."
+        },
+        {
+          "kind": "screenshot",
+          "text": "Blitz 60s awards a +10s Bonus toast and immediately deals the next board.",
+          "imageRelPath": "screenshots/02-blitz-bonus-toast.png",
+          "alt": "Blitz 60s awards a +10s Bonus toast and immediately deals the next board."
+        },
+        {
+          "kind": "screenshot",
+          "text": "Zen mode removes the countdown pressure for relaxed untimed matching.",
+          "imageRelPath": "screenshots/03-zen-mode.png",
+          "alt": "Zen mode removes the countdown pressure for relaxed untimed matching."
+        },
+        {
+          "kind": "screenshot",
+          "text": "Very Hard difficulty enables the Mirror Decoys banner and uniform-shaded 30-tile board.",
+          "imageRelPath": "screenshots/04-chiral-very-hard.png",
+          "alt": "Very Hard difficulty enables the Mirror Decoys banner and uniform-shaded 30-tile board."
+        }
+      ],
+      "durationMs": 63062
+    }
+  ]
+}

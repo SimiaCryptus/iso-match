@@ -1,0 +1,512 @@
+{
+  "schemaVersion": 1,
+  "slug": "01-core-matching",
+  "title": "Episode 1 — Face-Up 3D Matching & Combos",
+  "projectName": "IsoMatch",
+  "generatedAt": "2026-12-16T23:37:17.426Z",
+  "clockOriginEpochMs": 1797464171554,
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "video": {
+    "videoRelPath": "video.mp4",
+    "srtRelPath": "video.srt",
+    "vttRelPath": "video.vtt",
+    "durationMs": 59960,
+    "rawVideoDurationMs": 59440
+  },
+  "segments": {
+    "introSplash": {
+      "startMs": 12,
+      "endMs": 2587,
+      "durationMs": 2575,
+      "label": "Face-Up 3D Matching & Combos"
+    },
+    "gameplay": {
+      "startMs": 2587,
+      "endMs": 55571,
+      "durationMs": 52984,
+      "label": "gameplay"
+    },
+    "outroSplash": {
+      "startMs": 55571,
+      "endMs": 59477,
+      "durationMs": 3906,
+      "label": "Explore IsoMatch · 3D Spatial Matching"
+    },
+    "sections": [
+      {
+        "title": "Episode 1: Core matching loop, combos, mismatch feedback, hints, and help",
+        "status": "passed",
+        "startMs": 1,
+        "endMs": 59478,
+        "durationMs": 59619
+      }
+    ]
+  },
+  "events": [
+    {
+      "kind": "splash_intro",
+      "label": "Face-Up 3D Matching & Combos",
+      "startMs": 12,
+      "endMs": 2587,
+      "box": {
+        "x": 164.3,
+        "y": 324,
+        "width": 1111.5,
+        "height": 370.4,
+        "normX": 0.1141,
+        "normY": 0.324,
+        "normWidth": 0.7718,
+        "normHeight": 0.3704
+      },
+      "data": {
+        "badge": "Episode 1",
+        "title": "Face-Up 3D Matching & Combos",
+        "subtitle": "Spot rotated twins, chain streak multipliers, and master the HUD.",
+        "commands": [
+          "Click Pair",
+          "H Hint",
+          "? Help"
+        ],
+        "theme": "system"
+      },
+      "id": 1,
+      "durationMs": 2575
+    },
+    {
+      "kind": "narration",
+      "label": "cue-1",
+      "startMs": 2879,
+      "endMs": 11519,
+      "durationMs": 8640,
+      "data": {
+        "cueIndex": 1,
+        "text": "Welcome to IsoMatch — a face-up speed-matching game where every 3D sculpture is visible from the first second, rotated in plain sight.",
+        "mode": "say",
+        "provider": "elevenlabs"
+      },
+      "id": 2
+    },
+    {
+      "kind": "screenshot",
+      "label": "opening-board",
+      "startMs": 11996,
+      "endMs": 12206,
+      "data": {
+        "slug": "opening-board",
+        "narrative": "Opening Grade 10 Sprint board with 20 face-up, auto-tumbling 3D voxel sculptures.",
+        "imageRelPath": "screenshots/01-opening-board.png",
+        "index": 1
+      },
+      "id": 3,
+      "durationMs": 210
+    },
+    {
+      "kind": "narration",
+      "label": "cue-2",
+      "startMs": 12206,
+      "endMs": 21486,
+      "durationMs": 9280,
+      "data": {
+        "cueIndex": 2,
+        "text": "Spot two identical block clusters turned to different angles and click both tiles. Chaining quick matches builds your streak multiplier up to eight times.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 4
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 12648,
+      "endMs": 12889,
+      "point": {
+        "x": 720,
+        "y": 405.7,
+        "normX": 0.5,
+        "normY": 0.4057
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 12236
+      },
+      "id": 5,
+      "durationMs": 241
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 13389,
+      "endMs": 13626,
+      "point": {
+        "x": 938.4,
+        "y": 405.7,
+        "normX": 0.6517,
+        "normY": 0.4057
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 12905
+      },
+      "id": 6,
+      "durationMs": 237
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 14136,
+      "endMs": 14317,
+      "point": {
+        "x": 1156.8,
+        "y": 170.4,
+        "normX": 0.8033,
+        "normY": 0.1704
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 13652
+      },
+      "id": 7,
+      "durationMs": 181
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 14777,
+      "endMs": 15019,
+      "point": {
+        "x": 1156.8,
+        "y": 405.7,
+        "normX": 0.8033,
+        "normY": 0.4057
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 14328
+      },
+      "id": 8,
+      "durationMs": 242
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 15556,
+      "endMs": 15724,
+      "point": {
+        "x": 283.2,
+        "y": 405.7,
+        "normX": 0.1967,
+        "normY": 0.4057
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 15060
+      },
+      "id": 9,
+      "durationMs": 168
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 16217,
+      "endMs": 16498,
+      "point": {
+        "x": 283.2,
+        "y": 641,
+        "normX": 0.1967,
+        "normY": 0.641
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 15736
+      },
+      "id": 10,
+      "durationMs": 281
+    },
+    {
+      "kind": "screenshot",
+      "label": "combo-streak",
+      "startMs": 21970,
+      "endMs": 22120,
+      "data": {
+        "slug": "combo-streak",
+        "narrative": "Three consecutive matches light up the ×3 hot combo badge and climb the score.",
+        "imageRelPath": "screenshots/02-combo-streak.png",
+        "index": 2
+      },
+      "id": 11,
+      "durationMs": 150
+    },
+    {
+      "kind": "narration",
+      "label": "cue-3",
+      "startMs": 22120,
+      "endMs": 28680,
+      "durationMs": 6560,
+      "data": {
+        "cueIndex": 3,
+        "text": "Pick two non-matching sculptures and the tiles flash red, resetting your streak and docking twenty-five points.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 12
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 22607,
+      "endMs": 22806,
+      "point": {
+        "x": 938.4,
+        "y": 170.4,
+        "normX": 0.6517,
+        "normY": 0.1704
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 22136
+      },
+      "id": 13,
+      "durationMs": 199
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 23301,
+      "endMs": 23741,
+      "point": {
+        "x": 501.6,
+        "y": 405.7,
+        "normX": 0.3483,
+        "normY": 0.4057
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 22821
+      },
+      "id": 14,
+      "durationMs": 440
+    },
+    {
+      "kind": "narration",
+      "label": "cue-4",
+      "startMs": 29141,
+      "endMs": 37461,
+      "durationMs": 8320,
+      "data": {
+        "cueIndex": 4,
+        "text": "If a stubborn pair hides in plain sight, press H or click Hint to glow a matching set — then clear it right off the board.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 15
+    },
+    {
+      "kind": "click",
+      "label": "btn-hint",
+      "startMs": 29867,
+      "endMs": 30398,
+      "point": {
+        "x": 1267.1,
+        "y": 22.9,
+        "normX": 0.8799,
+        "normY": 0.0229
+      },
+      "box": {
+        "x": 1241.9,
+        "y": 8,
+        "width": 50.3,
+        "height": 29.8,
+        "normX": 0.8624,
+        "normY": 0.008,
+        "normWidth": 0.035,
+        "normHeight": 0.0298
+      },
+      "target": {
+        "tag": "button",
+        "id": "btn-hint",
+        "className": "ctrl-btn",
+        "text": "Hint"
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 29141
+      },
+      "id": 16,
+      "durationMs": 531
+    },
+    {
+      "kind": "screenshot",
+      "label": "hint-highlight",
+      "startMs": 30415,
+      "endMs": 30600,
+      "data": {
+        "slug": "hint-highlight",
+        "narrative": "Clicking Hint highlights a valid matching pair with a glowing outline.",
+        "imageRelPath": "screenshots/03-hint-highlight.png",
+        "index": 3
+      },
+      "id": 17,
+      "durationMs": 185
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 31109,
+      "endMs": 31275,
+      "point": {
+        "x": 938.4,
+        "y": 170.4,
+        "normX": 0.6517,
+        "normY": 0.1704
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 30630
+      },
+      "id": 18,
+      "durationMs": 166
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 31762,
+      "endMs": 32045,
+      "point": {
+        "x": 501.6,
+        "y": 641,
+        "normX": 0.3483,
+        "normY": 0.641
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 31290
+      },
+      "id": 19,
+      "durationMs": 283
+    },
+    {
+      "kind": "narration",
+      "label": "cue-5",
+      "startMs": 37928,
+      "endMs": 44568,
+      "durationMs": 6640,
+      "data": {
+        "cueIndex": 5,
+        "text": "Open the help overlay anytime to review game modes, drag-to-spin inspection, and full keyboard shortcuts.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 20
+    },
+    {
+      "kind": "click",
+      "label": "btn-help",
+      "startMs": 38706,
+      "endMs": 39283,
+      "point": {
+        "x": 1412,
+        "y": 22.9,
+        "normX": 0.9806,
+        "normY": 0.0229
+      },
+      "box": {
+        "x": 1396,
+        "y": 8,
+        "width": 32,
+        "height": 29.8,
+        "normX": 0.9694,
+        "normY": 0.008,
+        "normWidth": 0.0222,
+        "normHeight": 0.0298
+      },
+      "target": {
+        "tag": "button",
+        "id": "btn-help",
+        "className": "ctrl-btn ctrl-icon",
+        "text": "?"
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 37928
+      },
+      "id": 21,
+      "durationMs": 577
+    },
+    {
+      "kind": "screenshot",
+      "label": "help-modal",
+      "startMs": 39300,
+      "endMs": 39822,
+      "data": {
+        "slug": "help-modal",
+        "narrative": "Help dialog summarizing drag-to-spin inspection, figure families, modes, and keyboard shortcuts.",
+        "imageRelPath": "screenshots/04-help-modal.png",
+        "index": 4
+      },
+      "id": 22,
+      "durationMs": 522
+    },
+    {
+      "kind": "key",
+      "label": "Escape",
+      "startMs": 40728,
+      "endMs": 41042,
+      "data": {
+        "key": "Escape"
+      },
+      "id": 23,
+      "durationMs": 314
+    },
+    {
+      "kind": "narration",
+      "label": "cue-6",
+      "startMs": 45021,
+      "endMs": 55101,
+      "durationMs": 10080,
+      "data": {
+        "cueIndex": 6,
+        "text": "That is the core IsoMatch loop — zero hidden cards, pure spatial speed. Up next, hands-on 3D inspection and all four shape families.",
+        "mode": "say",
+        "provider": "elevenlabs"
+      },
+      "id": 24
+    },
+    {
+      "kind": "splash_outro",
+      "label": "Explore IsoMatch · 3D Spatial Matching",
+      "startMs": 55571,
+      "endMs": 59477,
+      "box": {
+        "x": 167.2,
+        "y": 242.8,
+        "width": 1105.6,
+        "height": 545.3,
+        "normX": 0.1161,
+        "normY": 0.2428,
+        "normWidth": 0.7678,
+        "normHeight": 0.5453
+      },
+      "data": {
+        "heading": "Explore IsoMatch · 3D Spatial Matching",
+        "repoUrl": "https://games.cognotik.com/games/iso-match/",
+        "installCmd": "python3 -m http.server 8766",
+        "theme": "mainMenu",
+        "qrBox": {
+          "x": 949,
+          "y": 375.8,
+          "width": 252.7,
+          "height": 279.4,
+          "normX": 0.659,
+          "normY": 0.3758,
+          "normWidth": 0.1755,
+          "normHeight": 0.2794
+        }
+      },
+      "id": 25,
+      "durationMs": 3906
+    }
+  ]
+}

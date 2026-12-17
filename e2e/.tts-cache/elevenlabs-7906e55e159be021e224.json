@@ -1,0 +1,9 @@
+{
+  "v": 1,
+  "provider": "elevenlabs",
+  "voice": "eVbXsk380msCd98VvvmQ",
+  "model": "eleven_v4",
+  "text": "Switch the figure family to Crystals for sharp, faceted polyhedra with crisp directional shading. Dragging any gem lets you inspect its faces from every side.",
+  "durationMs": 10160,
+  "createdAt": "2026-12-16T23:37:50.010Z"
+}

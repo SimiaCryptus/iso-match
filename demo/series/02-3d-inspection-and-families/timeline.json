@@ -1,0 +1,735 @@
+{
+  "schemaVersion": 1,
+  "slug": "02-3d-inspection-and-families",
+  "title": "Episode 2 — 3D Inspection & Four Shape Families",
+  "projectName": "IsoMatch",
+  "generatedAt": "2026-12-16T23:39:05.931Z",
+  "clockOriginEpochMs": 1797464277470,
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "video": {
+    "videoRelPath": "video.mp4",
+    "srtRelPath": "video.srt",
+    "vttRelPath": "video.vtt",
+    "durationMs": 62560,
+    "rawVideoDurationMs": 62040
+  },
+  "segments": {
+    "introSplash": {
+      "startMs": 10,
+      "endMs": 2562,
+      "durationMs": 2552,
+      "label": "3D Inspection & Shape Families"
+    },
+    "gameplay": {
+      "startMs": 2562,
+      "endMs": 58207,
+      "durationMs": 55645,
+      "label": "gameplay"
+    },
+    "outroSplash": {
+      "startMs": 58207,
+      "endMs": 62090,
+      "durationMs": 3883,
+      "label": "Explore IsoMatch · 3D Spatial Matching"
+    },
+    "sections": [
+      {
+        "title": "Episode 2: Pause auto-spin, drag-to-inspect tiles, and cycle all four figure families",
+        "status": "passed",
+        "startMs": 0,
+        "endMs": 62091,
+        "durationMs": 62214
+      }
+    ]
+  },
+  "events": [
+    {
+      "kind": "splash_intro",
+      "label": "3D Inspection & Shape Families",
+      "startMs": 10,
+      "endMs": 2562,
+      "box": {
+        "x": 165.1,
+        "y": 308.5,
+        "width": 1109.7,
+        "height": 405,
+        "normX": 0.1147,
+        "normY": 0.3085,
+        "normWidth": 0.7706,
+        "normHeight": 0.405
+      },
+      "data": {
+        "badge": "Episode 2",
+        "title": "3D Inspection & Shape Families",
+        "subtitle": "Grab and spin any sculpture, then explore Blocks, Crystals, Geometric, and Mixed.",
+        "commands": [
+          "R Spin",
+          "Drag Tile",
+          "4 Families"
+        ],
+        "theme": "system"
+      },
+      "id": 1,
+      "durationMs": 2552
+    },
+    {
+      "kind": "narration",
+      "label": "cue-1",
+      "startMs": 2820,
+      "endMs": 10260,
+      "durationMs": 7440,
+      "data": {
+        "cueIndex": 1,
+        "text": "Every 3D tile in IsoMatch renders live in real time — and you are never stuck guessing from a single awkward angle.",
+        "mode": "say",
+        "provider": "elevenlabs"
+      },
+      "id": 2
+    },
+    {
+      "kind": "narration",
+      "label": "cue-2",
+      "startMs": 10715,
+      "endMs": 19035,
+      "durationMs": 8320,
+      "data": {
+        "cueIndex": 2,
+        "text": "Pause auto-spin with the Spin toggle, then click and drag right on any sculpture to turn it freely in your hands before locking in the match.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 3
+    },
+    {
+      "kind": "click",
+      "label": "btn-spin",
+      "startMs": 11411,
+      "endMs": 11798,
+      "point": {
+        "x": 1202.3,
+        "y": 22.9,
+        "normX": 0.8349,
+        "normY": 0.0229
+      },
+      "box": {
+        "x": 1168.7,
+        "y": 8,
+        "width": 67.3,
+        "height": 29.8,
+        "normX": 0.8116,
+        "normY": 0.008,
+        "normWidth": 0.0467,
+        "normHeight": 0.0298
+      },
+      "target": {
+        "tag": "button",
+        "id": "btn-spin",
+        "className": "ctrl-btn",
+        "text": "⟳ Spin"
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 10715
+      },
+      "id": 4,
+      "durationMs": 387
+    },
+    {
+      "kind": "drag",
+      "label": "#board .tile[data-index=\"3\"]",
+      "startMs": 12185,
+      "endMs": 13408,
+      "from": {
+        "x": 998.5,
+        "y": 181.6,
+        "normX": 0.6934,
+        "normY": 0.1816
+      },
+      "to": {
+        "x": 1133,
+        "y": 125.7,
+        "normX": 0.7868,
+        "normY": 0.1257
+      },
+      "box": {
+        "x": 951.5,
+        "y": 58.8,
+        "width": 213.5,
+        "height": 223.3,
+        "normX": 0.6608,
+        "normY": 0.0588,
+        "normWidth": 0.1483,
+        "normHeight": 0.2233
+      },
+      "target": {
+        "selector": "#board .tile[data-index=\"3\"]",
+        "tag": "canvas"
+      },
+      "data": {
+        "fromNorm": [
+          0.22,
+          0.55
+        ],
+        "toNorm": [
+          0.85,
+          0.3
+        ],
+        "glideStartMs": 11829
+      },
+      "id": 5,
+      "durationMs": 1223
+    },
+    {
+      "kind": "drag",
+      "label": "#board .tile[data-index=\"3\"]",
+      "startMs": 14108,
+      "endMs": 15214,
+      "from": {
+        "x": 1126.6,
+        "y": 134.9,
+        "normX": 0.7823,
+        "normY": 0.1349
+      },
+      "to": {
+        "x": 1004.9,
+        "y": 217.5,
+        "normX": 0.6978,
+        "normY": 0.2175
+      },
+      "box": {
+        "x": 951.5,
+        "y": 56.8,
+        "width": 213.5,
+        "height": 223.3,
+        "normX": 0.6608,
+        "normY": 0.0568,
+        "normWidth": 0.1483,
+        "normHeight": 0.2233
+      },
+      "target": {
+        "selector": "#board .tile[data-index=\"3\"]",
+        "tag": "canvas"
+      },
+      "data": {
+        "fromNorm": [
+          0.82,
+          0.35
+        ],
+        "toNorm": [
+          0.25,
+          0.72
+        ],
+        "glideStartMs": 13709
+      },
+      "id": 6,
+      "durationMs": 1106
+    },
+    {
+      "kind": "screenshot",
+      "label": "drag-inspect-voxels",
+      "startMs": 15512,
+      "endMs": 15682,
+      "data": {
+        "slug": "drag-inspect-voxels",
+        "narrative": "Auto-spin paused to manually grab and rotate a 3D voxel cluster in place.",
+        "imageRelPath": "screenshots/01-drag-inspect-voxels.png",
+        "index": 1
+      },
+      "id": 7,
+      "durationMs": 170
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 16147,
+      "endMs": 16380,
+      "point": {
+        "x": 1058.3,
+        "y": 168.4,
+        "normX": 0.7349,
+        "normY": 0.1684
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 15695
+      },
+      "id": 8,
+      "durationMs": 233
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 16871,
+      "endMs": 17133,
+      "point": {
+        "x": 1058.3,
+        "y": 405.7,
+        "normX": 0.7349,
+        "normY": 0.4057
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 16391
+      },
+      "id": 9,
+      "durationMs": 262
+    },
+    {
+      "kind": "click",
+      "label": "btn-spin",
+      "startMs": 17878,
+      "endMs": 18185,
+      "point": {
+        "x": 1207.5,
+        "y": 22.9,
+        "normX": 0.8385,
+        "normY": 0.0229
+      },
+      "box": {
+        "x": 1179,
+        "y": 8,
+        "width": 56.9,
+        "height": 29.8,
+        "normX": 0.8188,
+        "normY": 0.008,
+        "normWidth": 0.0395,
+        "normHeight": 0.0298
+      },
+      "target": {
+        "tag": "button",
+        "id": "btn-spin",
+        "className": "ctrl-btn",
+        "text": "⏸ Still"
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 17133
+      },
+      "id": 10,
+      "durationMs": 307
+    },
+    {
+      "kind": "narration",
+      "label": "cue-3",
+      "startMs": 19491,
+      "endMs": 29651,
+      "durationMs": 10160,
+      "data": {
+        "cueIndex": 3,
+        "text": "Switch the figure family to Crystals for sharp, faceted polyhedra with crisp directional shading. Dragging any gem lets you inspect its faces from every side.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 11
+    },
+    {
+      "kind": "select",
+      "label": "select-family",
+      "startMs": 19491,
+      "endMs": 20537,
+      "point": {
+        "x": 772.1,
+        "y": 22.9,
+        "normX": 0.5362,
+        "normY": 0.0229
+      },
+      "box": {
+        "x": 720.6,
+        "y": 8,
+        "width": 103,
+        "height": 29.8,
+        "normX": 0.5004,
+        "normY": 0.008,
+        "normWidth": 0.0715,
+        "normHeight": 0.0298
+      },
+      "target": {
+        "tag": "select",
+        "id": "select-family",
+        "ariaLabel": "Figure type",
+        "text": "3D Blocks Crystals Geometric Mixed"
+      },
+      "data": {
+        "value": "polyhedra"
+      },
+      "id": 12,
+      "durationMs": 1046
+    },
+    {
+      "kind": "drag",
+      "label": "#board .tile[data-index=\"2\"]",
+      "startMs": 21016,
+      "endMs": 22002,
+      "from": {
+        "x": 768.7,
+        "y": 170.4,
+        "normX": 0.5338,
+        "normY": 0.1704
+      },
+      "to": {
+        "x": 901.1,
+        "y": 152.5,
+        "normX": 0.6257,
+        "normY": 0.1525
+      },
+      "box": {
+        "x": 726,
+        "y": 58.8,
+        "width": 213.5,
+        "height": 223.3,
+        "normX": 0.5042,
+        "normY": 0.0588,
+        "normWidth": 0.1483,
+        "normHeight": 0.2233
+      },
+      "target": {
+        "selector": "#board .tile[data-index=\"2\"]",
+        "tag": "canvas"
+      },
+      "data": {
+        "fromNorm": [
+          0.2,
+          0.5
+        ],
+        "toNorm": [
+          0.82,
+          0.42
+        ],
+        "glideStartMs": 20646
+      },
+      "id": 13,
+      "durationMs": 986
+    },
+    {
+      "kind": "screenshot",
+      "label": "crystals-family",
+      "startMs": 22292,
+      "endMs": 22477,
+      "data": {
+        "slug": "crystals-family",
+        "narrative": "Faceted Crystals mode featuring rotating 3D polyhedra with directional lighting.",
+        "imageRelPath": "screenshots/02-crystals-family.png",
+        "index": 2
+      },
+      "id": 14,
+      "durationMs": 185
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 22941,
+      "endMs": 23097,
+      "point": {
+        "x": 832.8,
+        "y": 168.4,
+        "normX": 0.5783,
+        "normY": 0.1684
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 22493
+      },
+      "id": 15,
+      "durationMs": 156
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 23552,
+      "endMs": 23791,
+      "point": {
+        "x": 1058.3,
+        "y": 170.4,
+        "normX": 0.7349,
+        "normY": 0.1704
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 23109
+      },
+      "id": 16,
+      "durationMs": 239
+    },
+    {
+      "kind": "narration",
+      "label": "cue-4",
+      "startMs": 30105,
+      "endMs": 38585,
+      "durationMs": 8480,
+      "data": {
+        "cueIndex": 4,
+        "text": "Geometric mode deals flat parametric vector medallions that spin smoothly in two dimensions, training fast rotational symmetry spotting.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 17
+    },
+    {
+      "kind": "select",
+      "label": "select-family",
+      "startMs": 30105,
+      "endMs": 31197,
+      "point": {
+        "x": 772.1,
+        "y": 22.9,
+        "normX": 0.5362,
+        "normY": 0.0229
+      },
+      "box": {
+        "x": 720.6,
+        "y": 8,
+        "width": 103,
+        "height": 29.8,
+        "normX": 0.5004,
+        "normY": 0.008,
+        "normWidth": 0.0715,
+        "normHeight": 0.0298
+      },
+      "target": {
+        "tag": "select",
+        "id": "select-family",
+        "ariaLabel": "Figure type",
+        "text": "3D Blocks Crystals Geometric Mixed"
+      },
+      "data": {
+        "value": "svg"
+      },
+      "id": 18,
+      "durationMs": 1092
+    },
+    {
+      "kind": "screenshot",
+      "label": "geometric-family",
+      "startMs": 31267,
+      "endMs": 31453,
+      "data": {
+        "slug": "geometric-family",
+        "narrative": "Geometric mode with crisp parametric SVG medallions spinning in 2D.",
+        "imageRelPath": "screenshots/03-geometric-family.png",
+        "index": 3
+      },
+      "id": 19,
+      "durationMs": 186
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 31866,
+      "endMs": 32036,
+      "point": {
+        "x": 607.3,
+        "y": 170.4,
+        "normX": 0.4217,
+        "normY": 0.1704
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 31469
+      },
+      "id": 20,
+      "durationMs": 170
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 32435,
+      "endMs": 32682,
+      "point": {
+        "x": 607.3,
+        "y": 405.7,
+        "normX": 0.4217,
+        "normY": 0.4057
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 32046
+      },
+      "id": 21,
+      "durationMs": 247
+    },
+    {
+      "kind": "narration",
+      "label": "cue-5",
+      "startMs": 39042,
+      "endMs": 47602,
+      "durationMs": 8560,
+      "data": {
+        "cueIndex": 5,
+        "text": "Want everything at once? Mixed mode blends 3D blocks, faceted crystals, and geometric emblems onto a single lively board.",
+        "mode": "speakDuring",
+        "provider": "elevenlabs"
+      },
+      "id": 22
+    },
+    {
+      "kind": "select",
+      "label": "select-family",
+      "startMs": 39042,
+      "endMs": 40104,
+      "point": {
+        "x": 772.1,
+        "y": 22.9,
+        "normX": 0.5362,
+        "normY": 0.0229
+      },
+      "box": {
+        "x": 720.6,
+        "y": 8,
+        "width": 103,
+        "height": 29.8,
+        "normX": 0.5004,
+        "normY": 0.008,
+        "normWidth": 0.0715,
+        "normHeight": 0.0298
+      },
+      "target": {
+        "tag": "select",
+        "id": "select-family",
+        "ariaLabel": "Figure type",
+        "text": "3D Blocks Crystals Geometric Mixed"
+      },
+      "data": {
+        "value": "mixed"
+      },
+      "id": 23,
+      "durationMs": 1062
+    },
+    {
+      "kind": "screenshot",
+      "label": "mixed-family",
+      "startMs": 40188,
+      "endMs": 40370,
+      "data": {
+        "slug": "mixed-family",
+        "narrative": "Mixed mode combining 3D Blocks, Faceted Crystals, and Geometric shapes on one grid.",
+        "imageRelPath": "screenshots/04-mixed-family.png",
+        "index": 4
+      },
+      "id": 24,
+      "durationMs": 182
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 40827,
+      "endMs": 40998,
+      "point": {
+        "x": 607.3,
+        "y": 170.4,
+        "normX": 0.4217,
+        "normY": 0.1704
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 40391
+      },
+      "id": 25,
+      "durationMs": 171
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 41448,
+      "endMs": 41646,
+      "point": {
+        "x": 1058.3,
+        "y": 170.4,
+        "normX": 0.7349,
+        "normY": 0.1704
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 41013
+      },
+      "id": 26,
+      "durationMs": 198
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 42118,
+      "endMs": 42285,
+      "point": {
+        "x": 607.3,
+        "y": 405.7,
+        "normX": 0.4217,
+        "normY": 0.4057
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 41671
+      },
+      "id": 27,
+      "durationMs": 167
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 42745,
+      "endMs": 42985,
+      "point": {
+        "x": 832.8,
+        "y": 405.7,
+        "normX": 0.5783,
+        "normY": 0.4057
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 42294
+      },
+      "id": 28,
+      "durationMs": 240
+    },
+    {
+      "kind": "narration",
+      "label": "cue-6",
+      "startMs": 48061,
+      "endMs": 57741,
+      "durationMs": 9680,
+      "data": {
+        "cueIndex": 6,
+        "text": "Four visual worlds, one unified matching engine. Next, we put a stopwatch on it with Sprint, Blitz, Zen, and mirror-image decoys.",
+        "mode": "say",
+        "provider": "elevenlabs"
+      },
+      "id": 29
+    },
+    {
+      "kind": "splash_outro",
+      "label": "Explore IsoMatch · 3D Spatial Matching",
+      "startMs": 58207,
+      "endMs": 62090,
+      "box": {
+        "x": 168.4,
+        "y": 245.9,
+        "width": 1103.2,
+        "height": 544.2,
+        "normX": 0.1169,
+        "normY": 0.2459,
+        "normWidth": 0.7661,
+        "normHeight": 0.5442
+      },
+      "data": {
+        "heading": "Explore IsoMatch · 3D Spatial Matching",
+        "repoUrl": "https://games.cognotik.com/games/iso-match/",
+        "installCmd": "python3 -m http.server 8766",
+        "theme": "mainMenu",
+        "qrBox": {
+          "x": 949,
+          "y": 375.8,
+          "width": 252.7,
+          "height": 279.4,
+          "normX": 0.659,
+          "normY": 0.3758,
+          "normWidth": 0.1755,
+          "normHeight": 0.2794
+        }
+      },
+      "id": 30,
+      "durationMs": 3883
+    }
+  ]
+}

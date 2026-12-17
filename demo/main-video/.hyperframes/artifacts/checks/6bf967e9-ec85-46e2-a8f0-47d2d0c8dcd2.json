@@ -1,0 +1,257 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "filesScanned": 14
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "duration": 75.3,
+    "samples": [
+      4.183,
+      12.55,
+      20.917,
+      29.283,
+      37.65,
+      46.017,
+      54.383,
+      62.75,
+      71.117
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 0,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 2,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      4.183,
+      20.917,
+      37.65,
+      54.383,
+      71.117
+    ],
+    "checked": 2,
+    "passed": 2
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 3,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Face-up 3D spatial matching with spinning voxel sculpture...\" (14 words) is on screen 3.04 s (±0.01 s), under its 3.53 s floor: hold it about 0.5 s + 0.3 s a word (4.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Face-up 3D spatial matching with spinning voxel sculptures, faceted crystals, and mirror decoys.",
+        "selector": "#intro-sub",
+        "dataAttributes": {},
+        "sourceFile": "compositions/intro.html",
+        "bbox": {
+          "x": 367.1,
+          "y": 584.2,
+          "width": 1074.0300000000002,
+          "height": 77.01999999999998
+        },
+        "time": 0,
+        "words": 14,
+        "seconds": 3.037,
+        "floorSeconds": 3.525,
+        "measured": [
+          {
+            "time": 0,
+            "opacity": 0.64,
+            "heightPx": 77
+          },
+          {
+            "time": 0.126,
+            "opacity": 0.68,
+            "heightPx": 78
+          },
+          {
+            "time": 0.251,
+            "opacity": 0.78,
+            "heightPx": 79
+          },
+          {
+            "time": 0.377,
+            "opacity": 0.96,
+            "heightPx": 79
+          },
+          {
+            "time": 2.64,
+            "opacity": 1,
+            "heightPx": 79
+          },
+          {
+            "time": 2.766,
+            "opacity": 1,
+            "heightPx": 79
+          },
+          {
+            "time": 2.891,
+            "opacity": 0.95,
+            "heightPx": 79
+          },
+          {
+            "time": 3.017,
+            "opacity": 0.52,
+            "heightPx": 79
+          },
+          {
+            "time": 3.143,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.268,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 3.394,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 3 text elements stay under it for 0.5 s or more, the smallest \"3D Voxels & Crystals\" at 26 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "3D Voxels & Crystals",
+        "selector": "#intro-badges > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/intro.html",
+        "bbox": {
+          "x": 380,
+          "y": 686.92,
+          "width": 312.02,
+          "height": 35
+        },
+        "time": 0.503,
+        "times": [
+          0.503,
+          0.503,
+          0.629
+        ],
+        "fontPx": 26,
+        "floorPx": 28,
+        "seconds": 2.64,
+        "elements": [
+          {
+            "selector": "#intro-badges > span:nth-of-type(1)",
+            "text": "3D Voxels & Crystals",
+            "fontPx": 26,
+            "time": 0.503,
+            "seconds": 2.64
+          },
+          {
+            "selector": "#intro-badges > span:nth-of-type(2)",
+            "text": "Drag-to-Spin",
+            "fontPx": 26,
+            "time": 0.503,
+            "seconds": 2.64
+          },
+          {
+            "selector": "#intro-badges > span:nth-of-type(3)",
+            "text": "Chiral Decoys",
+            "fontPx": 26,
+            "time": 0.629,
+            "seconds": 2.514
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"04 · IsoMatch\" renders at 16 px for 2.64 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "04 · IsoMatch",
+        "selector": "#banner-1 > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/generated/banner-1.html",
+        "bbox": {
+          "x": 136.96,
+          "y": 908,
+          "width": 146.19,
+          "height": 20
+        },
+        "time": 3.52,
+        "times": [
+          3.52
+        ],
+        "fontPx": 16,
+        "floorPx": 28,
+        "seconds": 2.64,
+        "elements": [
+          {
+            "selector": "#banner-1 > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "04 · IsoMatch",
+            "fontPx": 16,
+            "time": 3.52,
+            "seconds": 2.64
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.12599999999999767,
+    "samples": 599
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "iso-match-e2e",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "demo:series": "DEMO_VIDEO=1 playwright test --config ./playwright.config.ts demos/ && node --experimental-strip-types buildSeriesIndex.ts",
+    "demo:series:fast": "DEMO_VIDEO=0 playwright test --config ./playwright.config.ts demos/ && node --experimental-strip-types buildSeriesIndex.ts",
+    "demo:ep": "DEMO_VIDEO=1 playwright test --config ./playwright.config.ts",
+    "demo:index": "node --experimental-strip-types buildSeriesIndex.ts",
+    "demo:main-video": "bash ../demo/main-video/render.sh"
+  },
+  "devDependencies": {
+    "@cognotik/e2e-demo-kit": "file:../../../packages/e2e-demo-kit",
+    "@playwright/test": "1.65.2",
+    "@types/node": "^22.10.2"
+  }
+}

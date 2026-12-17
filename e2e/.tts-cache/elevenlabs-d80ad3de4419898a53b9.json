@@ -1,0 +1,9 @@
+{
+  "v": 1,
+  "provider": "elevenlabs",
+  "voice": "eVbXsk380msCd98VvvmQ",
+  "model": "eleven_v4",
+  "text": "Need a breather? Zen mode removes the countdown entirely so you can inspect shapes and match at your own pace.",
+  "durationMs": 6880,
+  "createdAt": "2026-12-16T23:39:14.355Z"
+}

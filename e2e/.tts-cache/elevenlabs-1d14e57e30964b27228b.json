@@ -1,0 +1,9 @@
+{
+  "v": 1,
+  "provider": "elevenlabs",
+  "voice": "eVbXsk380msCd98VvvmQ",
+  "model": "eleven_v4",
+  "text": "Pause auto-spin with the Spin toggle, then click and drag right on any sculpture to turn it freely in your hands before locking in the match.",
+  "durationMs": 8320,
+  "createdAt": "2026-12-16T23:37:47.181Z"
+}

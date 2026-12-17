@@ -1,0 +1,9 @@
+{
+  "v": 1,
+  "provider": "elevenlabs",
+  "voice": "eVbXsk380msCd98VvvmQ",
+  "model": "eleven_v4",
+  "text": "Welcome to IsoMatch — a face-up speed-matching game where every 3D sculpture is visible from the first second, rotated in plain sight.",
+  "durationMs": 8640,
+  "createdAt": "2026-12-16T23:36:00.255Z"
+}

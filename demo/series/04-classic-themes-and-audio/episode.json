@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "slug": "04-classic-themes-and-audio",
+  "title": "Episode 4 — Classic Mode, Themes & Keyboard Flow",
+  "projectName": "IsoMatch",
+  "generatedAt": "2026-12-16T23:41:53.704Z",
+  "theme": "mainMenu",
+  "stats": {
+    "sectionsTotal": 1,
+    "sectionsPassed": 1,
+    "sectionsFailed": 0,
+    "screenshots": 4
+  },
+  "video": {
+    "videoRelPath": "video.mp4",
+    "srtRelPath": "video.srt",
+    "vttRelPath": "video.vtt",
+    "ttsProvider": "elevenlabs",
+    "ttsVoice": "eVbXsk380msCd98VvvmQ",
+    "ttsModel": "eleven_v4",
+    "durationSec": 62.88,
+    "cueCount": 6
+  },
+  "timelineRelPath": "timeline.json",
+  "sections": [
+    {
+      "title": "Episode 4: Classic monochrome mode, live Cognotik themes, audio toggle, and keyboard shortcuts",
+      "status": "passed",
+      "entries": [
+        {
+          "kind": "screenshot",
+          "text": "Classic mode removes color cues and pauses spin for pure monochrome mental rotation.",
+          "imageRelPath": "screenshots/01-classic-monochrome.png",
+          "alt": "Classic mode removes color cues and pauses spin for pure monochrome mental rotation."
+        },
+        {
+          "kind": "screenshot",
+          "text": "New Game light theme with high-contrast daylight canvas rendering.",
+          "imageRelPath": "screenshots/02-theme-newgame-light.png",
+          "alt": "New Game light theme with high-contrast daylight canvas rendering."
+        },
+        {
+          "kind": "screenshot",
+          "text": "Synthwave theme with vibrant neon accents and dark stage backdrop.",
+          "imageRelPath": "screenshots/03-theme-synthwave.png",
+          "alt": "Synthwave theme with vibrant neon accents and dark stage backdrop."
+        },
+        {
+          "kind": "screenshot",
+          "text": "Jungle Biome theme re-coloring both UI chrome and 3D lighting.",
+          "imageRelPath": "screenshots/04-theme-jungle-biome.png",
+          "alt": "Jungle Biome theme re-coloring both UI chrome and 3D lighting."
+        }
+      ],
+      "durationMs": 62488
+    }
+  ]
+}

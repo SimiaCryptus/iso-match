@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "slug": "01-core-matching",
+  "title": "Episode 1 — Face-Up 3D Matching & Combos",
+  "projectName": "IsoMatch",
+  "generatedAt": "2026-12-16T23:37:17.428Z",
+  "theme": "mainMenu",
+  "stats": {
+    "sectionsTotal": 1,
+    "sectionsPassed": 1,
+    "sectionsFailed": 0,
+    "screenshots": 4
+  },
+  "video": {
+    "videoRelPath": "video.mp4",
+    "srtRelPath": "video.srt",
+    "vttRelPath": "video.vtt",
+    "ttsProvider": "elevenlabs",
+    "ttsVoice": "eVbXsk380msCd98VvvmQ",
+    "ttsModel": "eleven_v4",
+    "durationSec": 59.96,
+    "cueCount": 6
+  },
+  "timelineRelPath": "timeline.json",
+  "sections": [
+    {
+      "title": "Episode 1: Core matching loop, combos, mismatch feedback, hints, and help",
+      "status": "passed",
+      "entries": [
+        {
+          "kind": "screenshot",
+          "text": "Opening Grade 10 Sprint board with 20 face-up, auto-tumbling 3D voxel sculptures.",
+          "imageRelPath": "screenshots/01-opening-board.png",
+          "alt": "Opening Grade 10 Sprint board with 20 face-up, auto-tumbling 3D voxel sculptures."
+        },
+        {
+          "kind": "screenshot",
+          "text": "Three consecutive matches light up the ×3 hot combo badge and climb the score.",
+          "imageRelPath": "screenshots/02-combo-streak.png",
+          "alt": "Three consecutive matches light up the ×3 hot combo badge and climb the score."
+        },
+        {
+          "kind": "screenshot",
+          "text": "Clicking Hint highlights a valid matching pair with a glowing outline.",
+          "imageRelPath": "screenshots/03-hint-highlight.png",
+          "alt": "Clicking Hint highlights a valid matching pair with a glowing outline."
+        },
+        {
+          "kind": "screenshot",
+          "text": "Help dialog summarizing drag-to-spin inspection, figure families, modes, and keyboard shortcuts.",
+          "imageRelPath": "screenshots/04-help-modal.png",
+          "alt": "Help dialog summarizing drag-to-spin inspection, figure families, modes, and keyboard shortcuts."
+        }
+      ],
+      "durationMs": 59619
+    }
+  ]
+}

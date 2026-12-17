@@ -1,0 +1,9 @@
+{
+  "v": 1,
+  "provider": "elevenlabs",
+  "voice": "eVbXsk380msCd98VvvmQ",
+  "model": "eleven_v4",
+  "text": "Toggle procedural audio with the sound button, navigate tiles with arrow keys, or deal a fresh board anytime by pressing N.",
+  "durationMs": 8240,
+  "createdAt": "2026-12-16T23:40:42.881Z"
+}
