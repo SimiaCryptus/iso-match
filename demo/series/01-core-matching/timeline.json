@@ -97,7 +97,7 @@
       "data": {
         "slug": "opening-board",
         "narrative": "Opening Grade 10 Sprint board with 20 face-up, auto-tumbling 3D voxel sculptures.",
-        "imageRelPath": "screenshots/01-opening-board.png",
+        "imageRelPath": "screenshots/01-opening-board.webp",
         "index": 1
       },
       "id": 3,
@@ -233,7 +233,7 @@
       "data": {
         "slug": "combo-streak",
         "narrative": "Three consecutive matches light up the ×3 hot combo badge and climb the score.",
-        "imageRelPath": "screenshots/02-combo-streak.png",
+        "imageRelPath": "screenshots/02-combo-streak.webp",
         "index": 2
       },
       "id": 11,
@@ -345,7 +345,7 @@
       "data": {
         "slug": "hint-highlight",
         "narrative": "Clicking Hint highlights a valid matching pair with a glowing outline.",
-        "imageRelPath": "screenshots/03-hint-highlight.png",
+        "imageRelPath": "screenshots/03-hint-highlight.webp",
         "index": 3
       },
       "id": 17,
@@ -443,7 +443,7 @@
       "data": {
         "slug": "help-modal",
         "narrative": "Help dialog summarizing drag-to-spin inspection, figure families, modes, and keyboard shortcuts.",
-        "imageRelPath": "screenshots/04-help-modal.png",
+        "imageRelPath": "screenshots/04-help-modal.webp",
         "index": 4
       },
       "id": 22,

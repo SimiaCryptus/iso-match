@@ -30,25 +30,25 @@
         {
           "kind": "screenshot",
           "text": "Sprint completion summary showing score, clear time, 100% accuracy, and Share Board.",
-          "imageRelPath": "screenshots/01-sprint-summary.png",
+          "imageRelPath": "screenshots/01-sprint-summary.webp",
           "alt": "Sprint completion summary showing score, clear time, 100% accuracy, and Share Board."
         },
         {
           "kind": "screenshot",
           "text": "Blitz 60s awards a +10s Bonus toast and immediately deals the next board.",
-          "imageRelPath": "screenshots/02-blitz-bonus-toast.png",
+          "imageRelPath": "screenshots/02-blitz-bonus-toast.webp",
           "alt": "Blitz 60s awards a +10s Bonus toast and immediately deals the next board."
         },
         {
           "kind": "screenshot",
           "text": "Zen mode removes the countdown pressure for relaxed untimed matching.",
-          "imageRelPath": "screenshots/03-zen-mode.png",
+          "imageRelPath": "screenshots/03-zen-mode.webp",
           "alt": "Zen mode removes the countdown pressure for relaxed untimed matching."
         },
         {
           "kind": "screenshot",
           "text": "Very Hard difficulty enables the Mirror Decoys banner and uniform-shaded 30-tile board.",
-          "imageRelPath": "screenshots/04-chiral-very-hard.png",
+          "imageRelPath": "screenshots/04-chiral-very-hard.webp",
           "alt": "Very Hard difficulty enables the Mirror Decoys banner and uniform-shaded 30-tile board."
         }
       ],

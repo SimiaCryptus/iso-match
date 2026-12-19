@@ -30,25 +30,25 @@
         {
           "kind": "screenshot",
           "text": "Auto-spin paused to manually grab and rotate a 3D voxel cluster in place.",
-          "imageRelPath": "screenshots/01-drag-inspect-voxels.png",
+          "imageRelPath": "screenshots/01-drag-inspect-voxels.webp",
           "alt": "Auto-spin paused to manually grab and rotate a 3D voxel cluster in place."
         },
         {
           "kind": "screenshot",
           "text": "Faceted Crystals mode featuring rotating 3D polyhedra with directional lighting.",
-          "imageRelPath": "screenshots/02-crystals-family.png",
+          "imageRelPath": "screenshots/02-crystals-family.webp",
           "alt": "Faceted Crystals mode featuring rotating 3D polyhedra with directional lighting."
         },
         {
           "kind": "screenshot",
           "text": "Geometric mode with crisp parametric SVG medallions spinning in 2D.",
-          "imageRelPath": "screenshots/03-geometric-family.png",
+          "imageRelPath": "screenshots/03-geometric-family.webp",
           "alt": "Geometric mode with crisp parametric SVG medallions spinning in 2D."
         },
         {
           "kind": "screenshot",
           "text": "Mixed mode combining 3D Blocks, Faceted Crystals, and Geometric shapes on one grid.",
-          "imageRelPath": "screenshots/04-mixed-family.png",
+          "imageRelPath": "screenshots/04-mixed-family.webp",
           "alt": "Mixed mode combining 3D Blocks, Faceted Crystals, and Geometric shapes on one grid."
         }
       ],

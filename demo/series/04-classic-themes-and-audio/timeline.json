@@ -145,7 +145,7 @@
       "data": {
         "slug": "classic-monochrome",
         "narrative": "Classic mode removes color cues and pauses spin for pure monochrome mental rotation.",
-        "imageRelPath": "screenshots/01-classic-monochrome.png",
+        "imageRelPath": "screenshots/01-classic-monochrome.webp",
         "index": 1
       },
       "id": 5,
@@ -277,7 +277,7 @@
       "data": {
         "slug": "theme-newgame-light",
         "narrative": "New Game light theme with high-contrast daylight canvas rendering.",
-        "imageRelPath": "screenshots/02-theme-newgame-light.png",
+        "imageRelPath": "screenshots/02-theme-newgame-light.webp",
         "index": 2
       },
       "id": 11,
@@ -341,7 +341,7 @@
       "data": {
         "slug": "theme-synthwave",
         "narrative": "Synthwave theme with vibrant neon accents and dark stage backdrop.",
-        "imageRelPath": "screenshots/03-theme-synthwave.png",
+        "imageRelPath": "screenshots/03-theme-synthwave.webp",
         "index": 3
       },
       "id": 15,
@@ -355,7 +355,7 @@
       "data": {
         "slug": "theme-jungle-biome",
         "narrative": "Jungle Biome theme re-coloring both UI chrome and 3D lighting.",
-        "imageRelPath": "screenshots/04-theme-jungle-biome.png",
+        "imageRelPath": "screenshots/04-theme-jungle-biome.webp",
         "index": 4
       },
       "id": 16,

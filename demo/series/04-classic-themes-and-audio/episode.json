@@ -30,25 +30,25 @@
         {
           "kind": "screenshot",
           "text": "Classic mode removes color cues and pauses spin for pure monochrome mental rotation.",
-          "imageRelPath": "screenshots/01-classic-monochrome.png",
+          "imageRelPath": "screenshots/01-classic-monochrome.webp",
           "alt": "Classic mode removes color cues and pauses spin for pure monochrome mental rotation."
         },
         {
           "kind": "screenshot",
           "text": "New Game light theme with high-contrast daylight canvas rendering.",
-          "imageRelPath": "screenshots/02-theme-newgame-light.png",
+          "imageRelPath": "screenshots/02-theme-newgame-light.webp",
           "alt": "New Game light theme with high-contrast daylight canvas rendering."
         },
         {
           "kind": "screenshot",
           "text": "Synthwave theme with vibrant neon accents and dark stage backdrop.",
-          "imageRelPath": "screenshots/03-theme-synthwave.png",
+          "imageRelPath": "screenshots/03-theme-synthwave.webp",
           "alt": "Synthwave theme with vibrant neon accents and dark stage backdrop."
         },
         {
           "kind": "screenshot",
           "text": "Jungle Biome theme re-coloring both UI chrome and 3D lighting.",
-          "imageRelPath": "screenshots/04-theme-jungle-biome.png",
+          "imageRelPath": "screenshots/04-theme-jungle-biome.webp",
           "alt": "Jungle Biome theme re-coloring both UI chrome and 3D lighting."
         }
       ],
