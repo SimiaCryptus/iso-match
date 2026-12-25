@@ -3,8 +3,8 @@
   "slug": "01-core-matching",
   "title": "Episode 1 — Face-Up 3D Matching & Combos",
   "projectName": "IsoMatch",
-  "generatedAt": "2026-12-17T13:51:29.113Z",
-  "clockOriginEpochMs": 1797515424172,
+  "generatedAt": "2026-12-25T02:44:24.626Z",
+  "clockOriginEpochMs": 1798166596076,
   "viewport": {
     "width": 1440,
     "height": 1000
@@ -13,26 +13,26 @@
     "videoRelPath": "video.mp4",
     "srtRelPath": "video.srt",
     "vttRelPath": "video.vtt",
-    "durationMs": 59920,
-    "rawVideoDurationMs": 59400
+    "durationMs": 60960,
+    "rawVideoDurationMs": 60440
   },
   "segments": {
     "introSplash": {
       "startMs": 9,
-      "endMs": 2553,
-      "durationMs": 2544,
+      "endMs": 2556,
+      "durationMs": 2547,
       "label": "Face-Up 3D Matching & Combos"
     },
     "gameplay": {
-      "startMs": 2553,
-      "endMs": 55609,
-      "durationMs": 53056,
+      "startMs": 2556,
+      "endMs": 56589,
+      "durationMs": 54033,
       "label": "gameplay"
     },
     "outroSplash": {
-      "startMs": 55609,
-      "endMs": 59499,
-      "durationMs": 3890,
+      "startMs": 56589,
+      "endMs": 60490,
+      "durationMs": 3901,
       "label": "Explore IsoMatch · 3D Spatial Matching"
     },
     "sections": [
@@ -40,8 +40,8 @@
         "title": "Episode 1: Core matching loop, combos, mismatch feedback, hints, and help",
         "status": "passed",
         "startMs": 0,
-        "endMs": 59500,
-        "durationMs": 59612
+        "endMs": 60491,
+        "durationMs": 60644
       }
     ]
   },
@@ -50,16 +50,16 @@
       "kind": "splash_intro",
       "label": "Face-Up 3D Matching & Combos",
       "startMs": 9,
-      "endMs": 2553,
+      "endMs": 2556,
       "box": {
-        "x": 164.3,
-        "y": 323.9,
-        "width": 1111.5,
-        "height": 370.4,
-        "normX": 0.1141,
-        "normY": 0.3239,
-        "normWidth": 0.7719,
-        "normHeight": 0.3704
+        "x": 166.1,
+        "y": 328.6,
+        "width": 1107.7,
+        "height": 369.1,
+        "normX": 0.1154,
+        "normY": 0.3286,
+        "normWidth": 0.7693,
+        "normHeight": 0.3691
       },
       "data": {
         "badge": "Episode 1",
@@ -73,13 +73,13 @@
         "theme": "system"
       },
       "id": 1,
-      "durationMs": 2544
+      "durationMs": 2547
     },
     {
       "kind": "narration",
       "label": "cue-1",
-      "startMs": 2873,
-      "endMs": 11513,
+      "startMs": 2926,
+      "endMs": 11566,
       "durationMs": 8640,
       "data": {
         "cueIndex": 1,
@@ -92,8 +92,8 @@
     {
       "kind": "screenshot",
       "label": "opening-board",
-      "startMs": 11990,
-      "endMs": 12178,
+      "startMs": 12043,
+      "endMs": 12726,
       "data": {
         "slug": "opening-board",
         "narrative": "Opening Grade 10 Sprint board with 20 face-up, auto-tumbling 3D voxel sculptures.",
@@ -101,13 +101,13 @@
         "index": 1
       },
       "id": 3,
-      "durationMs": 188
+      "durationMs": 683
     },
     {
       "kind": "narration",
       "label": "cue-2",
-      "startMs": 12179,
-      "endMs": 21459,
+      "startMs": 12727,
+      "endMs": 22007,
       "durationMs": 9280,
       "data": {
         "cueIndex": 2,
@@ -120,8 +120,8 @@
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 12610,
-      "endMs": 12864,
+      "startMs": 13234,
+      "endMs": 13477,
       "point": {
         "x": 720,
         "y": 405.7,
@@ -130,16 +130,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 12210
+        "glideStartMs": 12768
       },
       "id": 5,
-      "durationMs": 254
+      "durationMs": 243
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 13349,
-      "endMs": 13599,
+      "startMs": 14003,
+      "endMs": 14254,
       "point": {
         "x": 938.4,
         "y": 405.7,
@@ -148,16 +148,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 12882
+        "glideStartMs": 13498
       },
       "id": 6,
-      "durationMs": 250
+      "durationMs": 251
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 14132,
-      "endMs": 14302,
+      "startMs": 14803,
+      "endMs": 14971,
       "point": {
         "x": 1156.8,
         "y": 170.4,
@@ -166,16 +166,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 13649
+        "glideStartMs": 14284
       },
       "id": 7,
-      "durationMs": 170
+      "durationMs": 168
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 14747,
-      "endMs": 14996,
+      "startMs": 15472,
+      "endMs": 15719,
       "point": {
         "x": 1156.8,
         "y": 405.7,
@@ -184,16 +184,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 14318
+        "glideStartMs": 14986
       },
       "id": 8,
-      "durationMs": 249
+      "durationMs": 247
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 15486,
-      "endMs": 15665,
+      "startMs": 16286,
+      "endMs": 16459,
       "point": {
         "x": 283.2,
         "y": 405.7,
@@ -202,16 +202,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 15031
+        "glideStartMs": 15742
       },
       "id": 9,
-      "durationMs": 179
+      "durationMs": 173
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 16150,
-      "endMs": 16438,
+      "startMs": 16972,
+      "endMs": 17254,
       "point": {
         "x": 283.2,
         "y": 641,
@@ -220,16 +220,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 15677
+        "glideStartMs": 16473
       },
       "id": 10,
-      "durationMs": 288
+      "durationMs": 282
     },
     {
       "kind": "screenshot",
       "label": "combo-streak",
-      "startMs": 21946,
-      "endMs": 22139,
+      "startMs": 22490,
+      "endMs": 23127,
       "data": {
         "slug": "combo-streak",
         "narrative": "Three consecutive matches light up the ×3 hot combo badge and climb the score.",
@@ -237,13 +237,13 @@
         "index": 2
       },
       "id": 11,
-      "durationMs": 193
+      "durationMs": 637
     },
     {
       "kind": "narration",
       "label": "cue-3",
-      "startMs": 22139,
-      "endMs": 28699,
+      "startMs": 23127,
+      "endMs": 29687,
       "durationMs": 6560,
       "data": {
         "cueIndex": 3,
@@ -256,8 +256,8 @@
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 22613,
-      "endMs": 22819,
+      "startMs": 23665,
+      "endMs": 23864,
       "point": {
         "x": 938.4,
         "y": 170.4,
@@ -266,16 +266,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 22161
+        "glideStartMs": 23156
       },
       "id": 13,
-      "durationMs": 206
+      "durationMs": 199
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 23288,
-      "endMs": 23738,
+      "startMs": 24385,
+      "endMs": 24825,
       "point": {
         "x": 501.6,
         "y": 405.7,
@@ -284,16 +284,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 22833
+        "glideStartMs": 23874
       },
       "id": 14,
-      "durationMs": 450
+      "durationMs": 440
     },
     {
       "kind": "narration",
       "label": "cue-4",
-      "startMs": 29168,
-      "endMs": 37488,
+      "startMs": 30155,
+      "endMs": 38475,
       "durationMs": 8320,
       "data": {
         "cueIndex": 4,
@@ -306,8 +306,8 @@
     {
       "kind": "click",
       "label": "btn-hint",
-      "startMs": 29885,
-      "endMs": 30422,
+      "startMs": 30923,
+      "endMs": 31460,
       "point": {
         "x": 1267.1,
         "y": 22.9,
@@ -332,7 +332,7 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 29169
+        "glideStartMs": 30155
       },
       "id": 16,
       "durationMs": 537
@@ -340,8 +340,8 @@
     {
       "kind": "screenshot",
       "label": "hint-highlight",
-      "startMs": 30443,
-      "endMs": 30644,
+      "startMs": 31477,
+      "endMs": 32105,
       "data": {
         "slug": "hint-highlight",
         "narrative": "Clicking Hint highlights a valid matching pair with a glowing outline.",
@@ -349,13 +349,13 @@
         "index": 3
       },
       "id": 17,
-      "durationMs": 201
+      "durationMs": 628
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 31150,
-      "endMs": 31331,
+      "startMs": 32698,
+      "endMs": 32870,
       "point": {
         "x": 938.4,
         "y": 170.4,
@@ -364,16 +364,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 30667
+        "glideStartMs": 32143
       },
       "id": 18,
-      "durationMs": 181
+      "durationMs": 172
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 31819,
-      "endMs": 32103,
+      "startMs": 33380,
+      "endMs": 33662,
       "point": {
         "x": 501.6,
         "y": 641,
@@ -382,16 +382,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 31342
+        "glideStartMs": 32883
       },
       "id": 19,
-      "durationMs": 284
+      "durationMs": 282
     },
     {
       "kind": "narration",
       "label": "cue-5",
-      "startMs": 37956,
-      "endMs": 44596,
+      "startMs": 38944,
+      "endMs": 45584,
       "durationMs": 6640,
       "data": {
         "cueIndex": 5,
@@ -404,8 +404,8 @@
     {
       "kind": "click",
       "label": "btn-help",
-      "startMs": 38645,
-      "endMs": 39195,
+      "startMs": 39681,
+      "endMs": 40236,
       "point": {
         "x": 1412,
         "y": 22.9,
@@ -430,16 +430,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 37957
+        "glideStartMs": 38944
       },
       "id": 21,
-      "durationMs": 550
+      "durationMs": 555
     },
     {
       "kind": "screenshot",
       "label": "help-modal",
-      "startMs": 39208,
-      "endMs": 39555,
+      "startMs": 40246,
+      "endMs": 41328,
       "data": {
         "slug": "help-modal",
         "narrative": "Help dialog summarizing drag-to-spin inspection, figure families, modes, and keyboard shortcuts.",
@@ -447,24 +447,24 @@
         "index": 4
       },
       "id": 22,
-      "durationMs": 347
+      "durationMs": 1082
     },
     {
       "kind": "key",
       "label": "Escape",
-      "startMs": 40468,
-      "endMs": 40788,
+      "startMs": 42233,
+      "endMs": 42544,
       "data": {
         "key": "Escape"
       },
       "id": 23,
-      "durationMs": 320
+      "durationMs": 311
     },
     {
       "kind": "narration",
       "label": "cue-6",
-      "startMs": 45053,
-      "endMs": 55133,
+      "startMs": 46039,
+      "endMs": 56119,
       "durationMs": 10080,
       "data": {
         "cueIndex": 6,
@@ -477,8 +477,8 @@
     {
       "kind": "splash_outro",
       "label": "Explore IsoMatch · 3D Spatial Matching",
-      "startMs": 55609,
-      "endMs": 59499,
+      "startMs": 56589,
+      "endMs": 60490,
       "box": {
         "x": 168.4,
         "y": 245.9,
@@ -495,18 +495,18 @@
         "installCmd": "python3 -m http.server 8766",
         "theme": "mainMenu",
         "qrBox": {
-          "x": 949,
-          "y": 375.8,
-          "width": 252.7,
-          "height": 279.4,
-          "normX": 0.659,
-          "normY": 0.3758,
-          "normWidth": 0.1755,
-          "normHeight": 0.2794
+          "x": 948.5,
+          "y": 378.6,
+          "width": 252.2,
+          "height": 278.8,
+          "normX": 0.6587,
+          "normY": 0.3786,
+          "normWidth": 0.1751,
+          "normHeight": 0.2788
         }
       },
       "id": 25,
-      "durationMs": 3890
+      "durationMs": 3901
     }
   ]
 }

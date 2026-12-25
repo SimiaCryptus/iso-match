@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "projectName": "IsoMatch",
-  "generatedAt": "2026-12-17T13:54:54.253Z",
+  "generatedAt": "2026-12-25T02:47:56.105Z",
   "episodes": [
     {
       "slug": "01-core-matching",
       "title": "Episode 1 — Face-Up 3D Matching & Combos",
-      "duration": "59.9s",
-      "durationSec": 59.92,
+      "duration": "61.0s",
+      "durationSec": 60.96,
       "provider": "elevenlabs",
       "cueCount": 6,
       "hasVideo": true,
@@ -34,8 +34,8 @@
     {
       "slug": "03-modes-difficulty-and-chiral",
       "title": "Episode 3 — Modes, Difficulty & Mirror Decoys",
-      "duration": "63.6s",
-      "durationSec": 63.56,
+      "duration": "64.8s",
+      "durationSec": 64.76,
       "provider": "elevenlabs",
       "cueCount": 6,
       "hasVideo": true,
@@ -48,8 +48,8 @@
     {
       "slug": "04-classic-themes-and-audio",
       "title": "Episode 4 — Classic Mode, Themes & Keyboard Flow",
-      "duration": "62.9s",
-      "durationSec": 62.88,
+      "duration": "62.8s",
+      "durationSec": 62.84,
       "provider": "elevenlabs",
       "cueCount": 6,
       "hasVideo": true,

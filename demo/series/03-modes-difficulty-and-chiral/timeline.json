@@ -3,8 +3,8 @@
   "slug": "03-modes-difficulty-and-chiral",
   "title": "Episode 3 — Modes, Difficulty & Mirror Decoys",
   "projectName": "IsoMatch",
-  "generatedAt": "2026-12-17T13:53:45.834Z",
-  "clockOriginEpochMs": 1797515556920,
+  "generatedAt": "2026-12-25T02:46:47.147Z",
+  "clockOriginEpochMs": 1798166734363,
   "viewport": {
     "width": 1440,
     "height": 1000
@@ -13,26 +13,26 @@
     "videoRelPath": "video.mp4",
     "srtRelPath": "video.srt",
     "vttRelPath": "video.vtt",
-    "durationMs": 63560,
-    "rawVideoDurationMs": 63040
+    "durationMs": 64760,
+    "rawVideoDurationMs": 64240
   },
   "segments": {
     "introSplash": {
-      "startMs": 2,
-      "endMs": 2510,
-      "durationMs": 2508,
+      "startMs": 6,
+      "endMs": 2501,
+      "durationMs": 2495,
       "label": "Modes, Difficulty & Mirror Decoys"
     },
     "gameplay": {
-      "startMs": 2510,
-      "endMs": 59194,
-      "durationMs": 56684,
+      "startMs": 2501,
+      "endMs": 60430,
+      "durationMs": 57929,
       "label": "gameplay"
     },
     "outroSplash": {
-      "startMs": 59194,
-      "endMs": 63102,
-      "durationMs": 3908,
+      "startMs": 60430,
+      "endMs": 64358,
+      "durationMs": 3928,
       "label": "Explore IsoMatch · 3D Spatial Matching"
     },
     "sections": [
@@ -40,8 +40,8 @@
         "title": "Episode 3: Sprint completion, Blitz +10s bonus, Zen mode, and chiral decoy difficulty",
         "status": "passed",
         "startMs": 0,
-        "endMs": 63104,
-        "durationMs": 63169
+        "endMs": 64359,
+        "durationMs": 64433
       }
     ]
   },
@@ -49,17 +49,17 @@
     {
       "kind": "splash_intro",
       "label": "Modes, Difficulty & Mirror Decoys",
-      "startMs": 2,
-      "endMs": 2510,
+      "startMs": 6,
+      "endMs": 2501,
       "box": {
-        "x": 165.1,
-        "y": 326.1,
-        "width": 1109.7,
-        "height": 369.8,
-        "normX": 0.1147,
-        "normY": 0.3261,
-        "normWidth": 0.7706,
-        "normHeight": 0.3698
+        "x": 166.1,
+        "y": 328.5,
+        "width": 1107.8,
+        "height": 369.2,
+        "normX": 0.1154,
+        "normY": 0.3285,
+        "normWidth": 0.7693,
+        "normHeight": 0.3692
       },
       "data": {
         "badge": "Episode 3",
@@ -73,13 +73,13 @@
         "theme": "system"
       },
       "id": 1,
-      "durationMs": 2508
+      "durationMs": 2495
     },
     {
       "kind": "narration",
       "label": "cue-1",
-      "startMs": 2745,
-      "endMs": 10265,
+      "startMs": 2726,
+      "endMs": 10246,
       "durationMs": 7520,
       "data": {
         "cueIndex": 1,
@@ -92,8 +92,8 @@
     {
       "kind": "narration",
       "label": "cue-2",
-      "startMs": 10723,
-      "endMs": 19843,
+      "startMs": 10701,
+      "endMs": 19821,
       "durationMs": 9120,
       "data": {
         "cueIndex": 2,
@@ -106,8 +106,8 @@
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 11165,
-      "endMs": 11290,
+      "startMs": 11182,
+      "endMs": 11304,
       "point": {
         "x": 310.5,
         "y": 523.4,
@@ -116,16 +116,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 10748
+        "glideStartMs": 10727
       },
       "id": 4,
-      "durationMs": 125
+      "durationMs": 122
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 11754,
-      "endMs": 11901,
+      "startMs": 11789,
+      "endMs": 11932,
       "point": {
         "x": 856.5,
         "y": 523.4,
@@ -134,160 +134,160 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 11301
+        "glideStartMs": 11313
       },
       "id": 5,
-      "durationMs": 147
-    },
-    {
-      "kind": "click",
-      "label": "point-click",
-      "startMs": 12374,
-      "endMs": 12491,
-      "point": {
-        "x": 583.5,
-        "y": 523.4,
-        "normX": 0.4052,
-        "normY": 0.5234
-      },
-      "data": {
-        "button": "left",
-        "glideStartMs": 11915
-      },
-      "id": 6,
-      "durationMs": 117
-    },
-    {
-      "kind": "click",
-      "label": "point-click",
-      "startMs": 12962,
-      "endMs": 13116,
-      "point": {
-        "x": 1129.5,
-        "y": 523.4,
-        "normX": 0.7844,
-        "normY": 0.5234
-      },
-      "data": {
-        "button": "left",
-        "glideStartMs": 12503
-      },
-      "id": 7,
-      "durationMs": 154
-    },
-    {
-      "kind": "click",
-      "label": "point-click",
-      "startMs": 13611,
-      "endMs": 13722,
-      "point": {
-        "x": 856.5,
-        "y": 209.6,
-        "normX": 0.5948,
-        "normY": 0.2096
-      },
-      "data": {
-        "button": "left",
-        "glideStartMs": 13127
-      },
-      "id": 8,
-      "durationMs": 111
-    },
-    {
-      "kind": "click",
-      "label": "point-click",
-      "startMs": 14200,
-      "endMs": 14338,
-      "point": {
-        "x": 310.5,
-        "y": 837.1,
-        "normX": 0.2156,
-        "normY": 0.8371
-      },
-      "data": {
-        "button": "left",
-        "glideStartMs": 13731
-      },
-      "id": 9,
-      "durationMs": 138
-    },
-    {
-      "kind": "click",
-      "label": "point-click",
-      "startMs": 14814,
-      "endMs": 14923,
-      "point": {
-        "x": 310.5,
-        "y": 209.6,
-        "normX": 0.2156,
-        "normY": 0.2096
-      },
-      "data": {
-        "button": "left",
-        "glideStartMs": 14352
-      },
-      "id": 10,
-      "durationMs": 109
-    },
-    {
-      "kind": "click",
-      "label": "point-click",
-      "startMs": 15426,
-      "endMs": 15564,
-      "point": {
-        "x": 583.5,
-        "y": 837.1,
-        "normX": 0.4052,
-        "normY": 0.8371
-      },
-      "data": {
-        "button": "left",
-        "glideStartMs": 14936
-      },
-      "id": 11,
-      "durationMs": 138
-    },
-    {
-      "kind": "click",
-      "label": "point-click",
-      "startMs": 16057,
-      "endMs": 16164,
-      "point": {
-        "x": 1129.5,
-        "y": 209.6,
-        "normX": 0.7844,
-        "normY": 0.2096
-      },
-      "data": {
-        "button": "left",
-        "glideStartMs": 15572
-      },
-      "id": 12,
-      "durationMs": 107
-    },
-    {
-      "kind": "click",
-      "label": "point-click",
-      "startMs": 16668,
-      "endMs": 16811,
-      "point": {
-        "x": 856.5,
-        "y": 837.1,
-        "normX": 0.5948,
-        "normY": 0.8371
-      },
-      "data": {
-        "button": "left",
-        "glideStartMs": 16172
-      },
-      "id": 13,
       "durationMs": 143
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 17314,
-      "endMs": 17429,
+      "startMs": 12435,
+      "endMs": 12539,
+      "point": {
+        "x": 583.5,
+        "y": 523.4,
+        "normX": 0.4052,
+        "normY": 0.5234
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 11950
+      },
+      "id": 6,
+      "durationMs": 104
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 13038,
+      "endMs": 13175,
+      "point": {
+        "x": 1129.5,
+        "y": 523.4,
+        "normX": 0.7844,
+        "normY": 0.5234
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 12548
+      },
+      "id": 7,
+      "durationMs": 137
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 13670,
+      "endMs": 13776,
+      "point": {
+        "x": 856.5,
+        "y": 209.6,
+        "normX": 0.5948,
+        "normY": 0.2096
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 13187
+      },
+      "id": 8,
+      "durationMs": 106
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 14274,
+      "endMs": 14416,
+      "point": {
+        "x": 310.5,
+        "y": 837.1,
+        "normX": 0.2156,
+        "normY": 0.8371
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 13786
+      },
+      "id": 9,
+      "durationMs": 142
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 14914,
+      "endMs": 15026,
+      "point": {
+        "x": 310.5,
+        "y": 209.6,
+        "normX": 0.2156,
+        "normY": 0.2096
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 14425
+      },
+      "id": 10,
+      "durationMs": 112
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 15540,
+      "endMs": 15672,
+      "point": {
+        "x": 583.5,
+        "y": 837.1,
+        "normX": 0.4052,
+        "normY": 0.8371
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 15040
+      },
+      "id": 11,
+      "durationMs": 132
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 16179,
+      "endMs": 16285,
+      "point": {
+        "x": 1129.5,
+        "y": 209.6,
+        "normX": 0.7844,
+        "normY": 0.2096
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 15680
+      },
+      "id": 12,
+      "durationMs": 106
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 16805,
+      "endMs": 16946,
+      "point": {
+        "x": 856.5,
+        "y": 837.1,
+        "normX": 0.5948,
+        "normY": 0.8371
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 16293
+      },
+      "id": 13,
+      "durationMs": 141
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 17489,
+      "endMs": 17595,
       "point": {
         "x": 583.5,
         "y": 209.6,
@@ -296,16 +296,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 16825
+        "glideStartMs": 16959
       },
       "id": 14,
-      "durationMs": 115
+      "durationMs": 106
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 17883,
-      "endMs": 18027,
+      "startMs": 18084,
+      "endMs": 18222,
       "point": {
         "x": 1129.5,
         "y": 837.1,
@@ -314,16 +314,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 17436
+        "glideStartMs": 17604
       },
       "id": 15,
-      "durationMs": 144
+      "durationMs": 138
     },
     {
       "kind": "screenshot",
       "label": "sprint-summary",
-      "startMs": 18352,
-      "endMs": 18617,
+      "startMs": 18540,
+      "endMs": 19266,
       "data": {
         "slug": "sprint-summary",
         "narrative": "Sprint completion summary showing score, clear time, 100% accuracy, and Share Board.",
@@ -331,13 +331,13 @@
         "index": 1
       },
       "id": 16,
-      "durationMs": 265
+      "durationMs": 726
     },
     {
       "kind": "click",
       "label": "btn-close-summary",
-      "startMs": 20308,
-      "endMs": 20762,
+      "startMs": 21006,
+      "endMs": 21357,
       "point": {
         "x": 896.6,
         "y": 626.2,
@@ -362,16 +362,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 19328
+        "glideStartMs": 19971
       },
       "id": 17,
-      "durationMs": 454
+      "durationMs": 351
     },
     {
       "kind": "narration",
       "label": "cue-3",
-      "startMs": 20769,
-      "endMs": 30209,
+      "startMs": 21363,
+      "endMs": 30803,
       "durationMs": 9440,
       "data": {
         "cueIndex": 3,
@@ -384,8 +384,8 @@
     {
       "kind": "select",
       "label": "select-mode",
-      "startMs": 20769,
-      "endMs": 21826,
+      "startMs": 21363,
+      "endMs": 22408,
       "point": {
         "x": 873.6,
         "y": 22.9,
@@ -412,13 +412,13 @@
         "value": "blitz"
       },
       "id": 19,
-      "durationMs": 1057
+      "durationMs": 1045
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 22385,
-      "endMs": 22498,
+      "startMs": 22958,
+      "endMs": 23062,
       "point": {
         "x": 310.5,
         "y": 209.6,
@@ -427,16 +427,52 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 21916
+        "glideStartMs": 22483
       },
       "id": 20,
-      "durationMs": 113
+      "durationMs": 104
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 22960,
-      "endMs": 23103,
+      "startMs": 23554,
+      "endMs": 23689,
+      "point": {
+        "x": 583.5,
+        "y": 209.6,
+        "normX": 0.4052,
+        "normY": 0.2096
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 23070
+      },
+      "id": 21,
+      "durationMs": 135
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 24200,
+      "endMs": 24308,
+      "point": {
+        "x": 856.5,
+        "y": 209.6,
+        "normX": 0.5948,
+        "normY": 0.2096
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 23700
+      },
+      "id": 22,
+      "durationMs": 108
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 24830,
+      "endMs": 24986,
       "point": {
         "x": 1129.5,
         "y": 209.6,
@@ -445,70 +481,34 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 22511
+        "glideStartMs": 24319
       },
-      "id": 21,
-      "durationMs": 143
+      "id": 23,
+      "durationMs": 156
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 23589,
-      "endMs": 23700,
+      "startMs": 25508,
+      "endMs": 25619,
       "point": {
-        "x": 310.5,
+        "x": 583.5,
         "y": 523.4,
-        "normX": 0.2156,
+        "normX": 0.4052,
         "normY": 0.5234
       },
       "data": {
         "button": "left",
-        "glideStartMs": 23117
+        "glideStartMs": 25001
       },
-      "id": 22,
+      "id": 24,
       "durationMs": 111
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 24183,
-      "endMs": 24327,
-      "point": {
-        "x": 856.5,
-        "y": 523.4,
-        "normX": 0.5948,
-        "normY": 0.5234
-      },
-      "data": {
-        "button": "left",
-        "glideStartMs": 23708
-      },
-      "id": 23,
-      "durationMs": 144
-    },
-    {
-      "kind": "click",
-      "label": "point-click",
-      "startMs": 24820,
-      "endMs": 24932,
-      "point": {
-        "x": 583.5,
-        "y": 209.6,
-        "normX": 0.4052,
-        "normY": 0.2096
-      },
-      "data": {
-        "button": "left",
-        "glideStartMs": 24337
-      },
-      "id": 24,
-      "durationMs": 112
-    },
-    {
-      "kind": "click",
-      "label": "point-click",
-      "startMs": 25399,
-      "endMs": 25544,
+      "startMs": 26133,
+      "endMs": 26274,
       "point": {
         "x": 1129.5,
         "y": 523.4,
@@ -517,52 +517,34 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 24941
+        "glideStartMs": 25632
       },
       "id": 25,
-      "durationMs": 145
+      "durationMs": 141
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 26047,
-      "endMs": 26156,
+      "startMs": 26826,
+      "endMs": 26930,
       "point": {
-        "x": 583.5,
+        "x": 310.5,
         "y": 523.4,
-        "normX": 0.4052,
+        "normX": 0.2156,
         "normY": 0.5234
       },
       "data": {
         "button": "left",
-        "glideStartMs": 25554
+        "glideStartMs": 26282
       },
       "id": 26,
-      "durationMs": 109
+      "durationMs": 104
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 26609,
-      "endMs": 26755,
-      "point": {
-        "x": 583.5,
-        "y": 837.1,
-        "normX": 0.4052,
-        "normY": 0.8371
-      },
-      "data": {
-        "button": "left",
-        "glideStartMs": 26168
-      },
-      "id": 27,
-      "durationMs": 146
-    },
-    {
-      "kind": "click",
-      "label": "point-click",
-      "startMs": 27262,
-      "endMs": 27369,
+      "startMs": 27443,
+      "endMs": 27581,
       "point": {
         "x": 310.5,
         "y": 837.1,
@@ -571,16 +553,34 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 26764
+        "glideStartMs": 26938
       },
-      "id": 28,
-      "durationMs": 107
+      "id": 27,
+      "durationMs": 138
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 27863,
-      "endMs": 28001,
+      "startMs": 28093,
+      "endMs": 28196,
+      "point": {
+        "x": 583.5,
+        "y": 837.1,
+        "normX": 0.4052,
+        "normY": 0.8371
+      },
+      "data": {
+        "button": "left",
+        "glideStartMs": 27593
+      },
+      "id": 28,
+      "durationMs": 103
+    },
+    {
+      "kind": "click",
+      "label": "point-click",
+      "startMs": 28703,
+      "endMs": 28838,
       "point": {
         "x": 856.5,
         "y": 837.1,
@@ -589,34 +589,34 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 27381
+        "glideStartMs": 28205
       },
       "id": 29,
-      "durationMs": 138
+      "durationMs": 135
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 28490,
-      "endMs": 28599,
+      "startMs": 29391,
+      "endMs": 29499,
       "point": {
         "x": 856.5,
-        "y": 209.6,
+        "y": 523.4,
         "normX": 0.5948,
-        "normY": 0.2096
+        "normY": 0.5234
       },
       "data": {
         "button": "left",
-        "glideStartMs": 28011
+        "glideStartMs": 28848
       },
       "id": 30,
-      "durationMs": 109
+      "durationMs": 108
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 29102,
-      "endMs": 29242,
+      "startMs": 30017,
+      "endMs": 30154,
       "point": {
         "x": 1129.5,
         "y": 837.1,
@@ -625,16 +625,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 28608
+        "glideStartMs": 29507
       },
       "id": 31,
-      "durationMs": 140
+      "durationMs": 137
     },
     {
       "kind": "screenshot",
       "label": "blitz-bonus-toast",
-      "startMs": 29255,
-      "endMs": 29397,
+      "startMs": 30164,
+      "endMs": 30672,
       "data": {
         "slug": "blitz-bonus-toast",
         "narrative": "Blitz 60s awards a +10s Bonus toast and immediately deals the next board.",
@@ -642,49 +642,49 @@
         "index": 2
       },
       "id": 32,
-      "durationMs": 142
+      "durationMs": 508
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 30038,
-      "endMs": 30204,
+      "startMs": 31223,
+      "endMs": 31391,
       "point": {
-        "x": 1129.5,
+        "x": 310.5,
         "y": 209.6,
-        "normX": 0.7844,
+        "normX": 0.2156,
         "normY": 0.2096
       },
       "data": {
         "button": "left",
-        "glideStartMs": 29588
+        "glideStartMs": 30688
       },
       "id": 33,
-      "durationMs": 166
+      "durationMs": 168
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 30673,
-      "endMs": 30919,
+      "startMs": 31905,
+      "endMs": 32144,
       "point": {
-        "x": 856.5,
+        "x": 583.5,
         "y": 523.4,
-        "normX": 0.5948,
+        "normX": 0.4052,
         "normY": 0.5234
       },
       "data": {
         "button": "left",
-        "glideStartMs": 30218
+        "glideStartMs": 31408
       },
       "id": 34,
-      "durationMs": 246
+      "durationMs": 239
     },
     {
       "kind": "narration",
       "label": "cue-4",
-      "startMs": 30932,
-      "endMs": 37812,
+      "startMs": 32154,
+      "endMs": 39034,
       "durationMs": 6880,
       "data": {
         "cueIndex": 4,
@@ -697,8 +697,8 @@
     {
       "kind": "select",
       "label": "select-mode",
-      "startMs": 30932,
-      "endMs": 31986,
+      "startMs": 32154,
+      "endMs": 33225,
       "point": {
         "x": 873.6,
         "y": 22.9,
@@ -725,13 +725,13 @@
         "value": "zen"
       },
       "id": 36,
-      "durationMs": 1054
+      "durationMs": 1071
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 32550,
-      "endMs": 32727,
+      "startMs": 33821,
+      "endMs": 33996,
       "point": {
         "x": 310.5,
         "y": 209.6,
@@ -740,34 +740,34 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 32076
+        "glideStartMs": 33342
       },
       "id": 37,
-      "durationMs": 177
+      "durationMs": 175
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 33201,
-      "endMs": 33448,
+      "startMs": 34533,
+      "endMs": 34772,
       "point": {
-        "x": 583.5,
+        "x": 1129.5,
         "y": 209.6,
-        "normX": 0.4052,
+        "normX": 0.7844,
         "normY": 0.2096
       },
       "data": {
         "button": "left",
-        "glideStartMs": 32743
+        "glideStartMs": 34013
       },
       "id": 38,
-      "durationMs": 247
+      "durationMs": 239
     },
     {
       "kind": "screenshot",
       "label": "zen-mode",
-      "startMs": 33464,
-      "endMs": 33660,
+      "startMs": 34785,
+      "endMs": 35421,
       "data": {
         "slug": "zen-mode",
         "narrative": "Zen mode removes the countdown pressure for relaxed untimed matching.",
@@ -775,13 +775,13 @@
         "index": 3
       },
       "id": 39,
-      "durationMs": 196
+      "durationMs": 636
     },
     {
       "kind": "narration",
       "label": "cue-5",
-      "startMs": 38268,
-      "endMs": 48268,
+      "startMs": 39493,
+      "endMs": 49493,
       "durationMs": 10000,
       "data": {
         "cueIndex": 5,
@@ -794,8 +794,8 @@
     {
       "kind": "select",
       "label": "select-difficulty",
-      "startMs": 38268,
-      "endMs": 39423,
+      "startMs": 39493,
+      "endMs": 40674,
       "point": {
         "x": 1007.1,
         "y": 22.9,
@@ -822,13 +822,13 @@
         "value": "very-hard"
       },
       "id": 41,
-      "durationMs": 1155
+      "durationMs": 1181
     },
     {
       "kind": "screenshot",
       "label": "chiral-very-hard",
-      "startMs": 39843,
-      "endMs": 40033,
+      "startMs": 41127,
+      "endMs": 41767,
       "data": {
         "slug": "chiral-very-hard",
         "narrative": "Very Hard difficulty enables the Mirror Decoys banner and uniform-shaded 30-tile board.",
@@ -836,49 +836,49 @@
         "index": 4
       },
       "id": 42,
-      "durationMs": 190
+      "durationMs": 640
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 40526,
-      "endMs": 40710,
+      "startMs": 42203,
+      "endMs": 42401,
       "point": {
-        "x": 810,
+        "x": 450,
         "y": 170.3,
-        "normX": 0.5625,
+        "normX": 0.3125,
         "normY": 0.1703
       },
       "data": {
         "button": "left",
-        "glideStartMs": 40057
+        "glideStartMs": 41787
       },
       "id": 43,
-      "durationMs": 184
+      "durationMs": 198
     },
     {
       "kind": "click",
       "label": "point-click",
-      "startMs": 41205,
-      "endMs": 41459,
+      "startMs": 42921,
+      "endMs": 43174,
       "point": {
-        "x": 270,
-        "y": 353.3,
-        "normX": 0.1875,
-        "normY": 0.3533
+        "x": 630,
+        "y": 170.3,
+        "normX": 0.4375,
+        "normY": 0.1703
       },
       "data": {
         "button": "left",
-        "glideStartMs": 40731
+        "glideStartMs": 42412
       },
       "id": 44,
-      "durationMs": 254
+      "durationMs": 253
     },
     {
       "kind": "narration",
       "label": "cue-6",
-      "startMs": 48726,
-      "endMs": 58726,
+      "startMs": 49955,
+      "endMs": 59955,
       "durationMs": 10000,
       "data": {
         "cueIndex": 6,
@@ -891,17 +891,17 @@
     {
       "kind": "splash_outro",
       "label": "Explore IsoMatch · 3D Spatial Matching",
-      "startMs": 59194,
-      "endMs": 63102,
+      "startMs": 60430,
+      "endMs": 64358,
       "box": {
-        "x": 168.4,
-        "y": 245.9,
-        "width": 1103.2,
-        "height": 544.2,
-        "normX": 0.1169,
-        "normY": 0.2459,
-        "normWidth": 0.7661,
-        "normHeight": 0.5442
+        "x": 167.2,
+        "y": 242.8,
+        "width": 1105.6,
+        "height": 545.4,
+        "normX": 0.1161,
+        "normY": 0.2428,
+        "normWidth": 0.7678,
+        "normHeight": 0.5454
       },
       "data": {
         "heading": "Explore IsoMatch · 3D Spatial Matching",
@@ -909,18 +909,18 @@
         "installCmd": "python3 -m http.server 8766",
         "theme": "mainMenu",
         "qrBox": {
-          "x": 949.5,
-          "y": 373.2,
-          "width": 253.2,
-          "height": 279.9,
-          "normX": 0.6593,
-          "normY": 0.3732,
-          "normWidth": 0.1758,
-          "normHeight": 0.2799
+          "x": 949.9,
+          "y": 370.8,
+          "width": 253.6,
+          "height": 280.4,
+          "normX": 0.6596,
+          "normY": 0.3708,
+          "normWidth": 0.1761,
+          "normHeight": 0.2804
         }
       },
       "id": 46,
-      "durationMs": 3908
+      "durationMs": 3928
     }
   ]
 }

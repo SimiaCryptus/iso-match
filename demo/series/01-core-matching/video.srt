@@ -1,24 +1,24 @@
 1
-00:00:02,873 --> 00:00:11,513
+00:00:02,926 --> 00:00:11,566
 Welcome to IsoMatch — a face-up speed-matching game where every 3D sculpture is visible from the first second, rotated in plain sight.
 
 2
-00:00:12,179 --> 00:00:21,459
+00:00:12,727 --> 00:00:22,007
 Spot two identical block clusters turned to different angles and click both tiles. Chaining quick matches builds your streak multiplier up to eight times.
 
 3
-00:00:22,139 --> 00:00:28,699
+00:00:23,127 --> 00:00:29,687
 Pick two non-matching sculptures and the tiles flash red, resetting your streak and docking twenty-five points.
 
 4
-00:00:29,168 --> 00:00:37,488
+00:00:30,155 --> 00:00:38,475
 If a stubborn pair hides in plain sight, press H or click Hint to glow a matching set — then clear it right off the board.
 
 5
-00:00:37,956 --> 00:00:44,596
+00:00:38,944 --> 00:00:45,584
 Open the help overlay anytime to review game modes, drag-to-spin inspection, and full keyboard shortcuts.
 
 6
-00:00:45,053 --> 00:00:55,133
+00:00:46,039 --> 00:00:56,119
 That is the core IsoMatch loop — zero hidden cards, pure spatial speed. Up next, hands-on 3D inspection and all four shape families.
 
