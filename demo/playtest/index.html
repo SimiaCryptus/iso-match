@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en" data-default-theme="system">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>IsoMatch — Difficulty Playtest &amp; Calibration Report</title>
+  <link rel="stylesheet" href="../themes.css" />
+  <link rel="stylesheet" href="../demo.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <div class="site-header-top">
+        <nav class="breadcrumbs"><a href="series/">Demo Video Series</a></nav>
+        
+      </div>
+      <h1>IsoMatch — Difficulty Playtest &amp; Calibration Report</h1>
+      <ul class="meta-list">
+        <li><strong>Generated:</strong> 2026-12-26T19:42:06.250Z</li>
+        <li><strong>Tests:</strong> 3/3 passed</li>
+        <li><strong>Screenshots:</strong> 6</li>
+      </ul>
+    </div>
+  </header>
+  <main>
+    <section class="playtest-summary">
+      <h2>Empirical Difficulty Analysis</h2>
+      <div class="playtest-verdict needs-tuning">
+        <strong>Verdict:</strong> <span class="status-badge passed">NEEDS TUNING</span> · <strong>Archetype:</strong> Puzzle &amp; Math · 3D Spatial Rotation Matching · <strong>Total Trials:</strong> 14
+      </div>
+      <p class="report-note">Fair 3D-geometry matching bot (average profile: SO(3) rotational canonicalization on visible voxels, 8% decoy slip rate, zero pairId peeking).</p>
+      <p class="report-note">Tested 2 seeded boards across 7 difficulty tiers.</p>
+<div class="playtest-charts">
+<svg class="playtest-svg" viewBox="0 0 520 230" role="img" aria-label="Median score by difficulty">
+  <text x="52" y="18" fill="var(--color-text-strong)" font-size="13" font-weight="600">Median Score — average bot</text>
+  <line x1="52" y1="188.0" x2="500" y2="188.0" stroke="var(--color-border-subtle)" stroke-dasharray="2 3" /><text x="44" y="192.0" text-anchor="end" fill="var(--color-text-muted)" font-size="10">0</text>
+  <line x1="52" y1="148.0" x2="500" y2="148.0" stroke="var(--color-border-subtle)" stroke-dasharray="2 3" /><text x="44" y="152.0" text-anchor="end" fill="var(--color-text-muted)" font-size="10">1786</text>
+  <line x1="52" y1="108.0" x2="500" y2="108.0" stroke="var(--color-border-subtle)" stroke-dasharray="2 3" /><text x="44" y="112.0" text-anchor="end" fill="var(--color-text-muted)" font-size="10">3572</text>
+  <line x1="52" y1="68.0" x2="500" y2="68.0" stroke="var(--color-border-subtle)" stroke-dasharray="2 3" /><text x="44" y="72.0" text-anchor="end" fill="var(--color-text-muted)" font-size="10">5358</text>
+  <line x1="52" y1="28.0" x2="500" y2="28.0" stroke="var(--color-border-subtle)" stroke-dasharray="2 3" /><text x="44" y="32.0" text-anchor="end" fill="var(--color-text-muted)" font-size="10">7144</text>
+  
+  
+  <polyline fill="none" stroke="var(--color-brand)" stroke-width="2.5" points="52.0,120.0 126.7,141.0 201.3,67.4 276.0,55.8 350.7,80.0 425.3,104.3 500.0,114.0" />
+  <circle cx="52.0" cy="120.0" r="4.5" fill="var(--color-brand)" /><text x="52.0" y="216.0" text-anchor="middle" fill="var(--color-text-muted)" font-size="10">G3</text>
+  <circle cx="126.7" cy="141.0" r="4.5" fill="var(--color-brand)" /><text x="126.7" y="216.0" text-anchor="middle" fill="var(--color-text-muted)" font-size="10">G5</text>
+  <circle cx="201.3" cy="67.4" r="4.5" fill="var(--color-brand)" /><text x="201.3" y="216.0" text-anchor="middle" fill="var(--color-text-muted)" font-size="10">G7</text>
+  <circle cx="276.0" cy="55.8" r="4.5" fill="var(--color-brand)" /><text x="276.0" y="216.0" text-anchor="middle" fill="var(--color-text-muted)" font-size="10">Normal</text>
+  <circle cx="350.7" cy="80.0" r="4.5" fill="var(--color-brand)" /><text x="350.7" y="216.0" text-anchor="middle" fill="var(--color-text-muted)" font-size="10">Hard</text>
+  <circle cx="425.3" cy="104.3" r="4.5" fill="var(--color-brand)" /><text x="425.3" y="216.0" text-anchor="middle" fill="var(--color-text-muted)" font-size="10">V. Hard</text>
+  <circle cx="500.0" cy="114.0" r="4.5" fill="var(--color-brand)" /><text x="500.0" y="216.0" text-anchor="middle" fill="var(--color-text-muted)" font-size="10">Insane</text>
+</svg>
+<svg class="playtest-svg" viewBox="0 0 520 230" role="img" aria-label="Median round duration by difficulty">
+  <text x="52" y="18" fill="var(--color-text-strong)" font-size="13" font-weight="600">Median Duration (s) — average bot</text>
+  <line x1="52" y1="188.0" x2="500" y2="188.0" stroke="var(--color-border-subtle)" stroke-dasharray="2 3" /><text x="44" y="192.0" text-anchor="end" fill="var(--color-text-muted)" font-size="10">0.0s</text>
+  <line x1="52" y1="148.0" x2="500" y2="148.0" stroke="var(--color-border-subtle)" stroke-dasharray="2 3" /><text x="44" y="152.0" text-anchor="end" fill="var(--color-text-muted)" font-size="10">1.9s</text>
+  <line x1="52" y1="108.0" x2="500" y2="108.0" stroke="var(--color-border-subtle)" stroke-dasharray="2 3" /><text x="44" y="112.0" text-anchor="end" fill="var(--color-text-muted)" font-size="10">3.8s</text>
+  <line x1="52" y1="68.0" x2="500" y2="68.0" stroke="var(--color-border-subtle)" stroke-dasharray="2 3" /><text x="44" y="72.0" text-anchor="end" fill="var(--color-text-muted)" font-size="10">5.6s</text>
+  <line x1="52" y1="28.0" x2="500" y2="28.0" stroke="var(--color-border-subtle)" stroke-dasharray="2 3" /><text x="44" y="32.0" text-anchor="end" fill="var(--color-text-muted)" font-size="10">7.5s</text>
+  <polyline fill="none" stroke="var(--color-accent)" stroke-width="2.5" points="52.0,76.8 126.7,84.3 201.3,73.5 276.0,54.7 350.7,56.3 425.3,55.7 500.0,55.6" />
+  <circle cx="52.0" cy="76.8" r="4.5" fill="var(--color-accent)" /><text x="52.0" y="216.0" text-anchor="middle" fill="var(--color-text-muted)" font-size="10">G3</text>
+  <circle cx="126.7" cy="84.3" r="4.5" fill="var(--color-accent)" /><text x="126.7" y="216.0" text-anchor="middle" fill="var(--color-text-muted)" font-size="10">G5</text>
+  <circle cx="201.3" cy="73.5" r="4.5" fill="var(--color-accent)" /><text x="201.3" y="216.0" text-anchor="middle" fill="var(--color-text-muted)" font-size="10">G7</text>
+  <circle cx="276.0" cy="54.7" r="4.5" fill="var(--color-accent)" /><text x="276.0" y="216.0" text-anchor="middle" fill="var(--color-text-muted)" font-size="10">Normal</text>
+  <circle cx="350.7" cy="56.3" r="4.5" fill="var(--color-accent)" /><text x="350.7" y="216.0" text-anchor="middle" fill="var(--color-text-muted)" font-size="10">Hard</text>
+  <circle cx="425.3" cy="55.7" r="4.5" fill="var(--color-accent)" /><text x="425.3" y="216.0" text-anchor="middle" fill="var(--color-text-muted)" font-size="10">V. Hard</text>
+  <circle cx="500.0" cy="55.6" r="4.5" fill="var(--color-accent)" /><text x="500.0" y="216.0" text-anchor="middle" fill="var(--color-text-muted)" font-size="10">Insane</text>
+</svg>
+</div>
+      <h3>Detected Calibration Anomalies (4)</h3>
+      <ul class="playtest-anomalies">
+        <li class="playtest-anomaly warning"><strong>[TIMEOUT]</strong> Grade 10 (Normal) (voxels-sprint) timed out in 2/2 trials. <code>2/2 timeouts</code></li>
+        <li class="playtest-anomaly warning"><strong>[TIMEOUT]</strong> Hard (voxels-sprint) timed out in 2/2 trials. <code>2/2 timeouts</code></li>
+        <li class="playtest-anomaly warning"><strong>[TIMEOUT]</strong> Very Hard (voxels-sprint) timed out in 2/2 trials. <code>2/2 timeouts</code></li>
+        <li class="playtest-anomaly warning"><strong>[TIMEOUT]</strong> Insane (voxels-sprint) timed out in 2/2 trials. <code>2/2 timeouts</code></li>
+      </ul>
+      <h3>Difficulty Ladder Telemetry</h3>
+      <table class="episode-table">
+        <thead>
+          <tr>
+            <th>Difficulty</th>
+            <th>Bot Skill</th>
+            <th>Trials</th>
+            <th>Win Rate (95% CI)</th>
+            <th>Median Score</th>
+            <th>Median Time</th>
+            <th>Avg Progress</th>
+            <th>Softlocks</th>
+            <th>Live Config</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Grade 3</strong></td>
+            <td><code>average</code></td>
+            <td>2</td>
+            <td>50% <small>(10–91%)</small></td>
+            <td>3035</td>
+            <td>5.2s</td>
+            <td>100%</td>
+            <td>0</td>
+            <td><a class="play-config-btn" href="../../index.html?difficulty=grade-3&amp;seed=1001" target="_blank" rel="noopener">Play Config</a></td>
+          </tr>
+          <tr>
+            <td><strong>Grade 5</strong></td>
+            <td><code>average</code></td>
+            <td>2</td>
+            <td>100% <small>(34–100%)</small></td>
+            <td>2099.5</td>
+            <td>4.9s</td>
+            <td>100%</td>
+            <td>0</td>
+            <td><a class="play-config-btn" href="../../index.html?difficulty=grade-5&amp;seed=1001" target="_blank" rel="noopener">Play Config</a></td>
+          </tr>
+          <tr>
+            <td><strong>Grade 7</strong></td>
+            <td><code>average</code></td>
+            <td>2</td>
+            <td>100% <small>(34–100%)</small></td>
+            <td>5385.5</td>
+            <td>5.4s</td>
+            <td>100%</td>
+            <td>0</td>
+            <td><a class="play-config-btn" href="../../index.html?difficulty=grade-7&amp;seed=1001" target="_blank" rel="noopener">Play Config</a></td>
+          </tr>
+          <tr>
+            <td><strong>Grade 10 (Normal)</strong></td>
+            <td><code>average</code></td>
+            <td>2</td>
+            <td>0% <small>(0–66%)</small></td>
+            <td>5902.5</td>
+            <td>6.3s</td>
+            <td>85%</td>
+            <td>0</td>
+            <td><a class="play-config-btn" href="../../index.html?seed=1001" target="_blank" rel="noopener">Play Config</a></td>
+          </tr>
+          <tr>
+            <td><strong>Hard</strong></td>
+            <td><code>average</code></td>
+            <td>2</td>
+            <td>0% <small>(0–66%)</small></td>
+            <td>4820.5</td>
+            <td>6.2s</td>
+            <td>71%</td>
+            <td>0</td>
+            <td><a class="play-config-btn" href="../../index.html?difficulty=hard&amp;seed=1001" target="_blank" rel="noopener">Play Config</a></td>
+          </tr>
+          <tr>
+            <td><strong>Very Hard</strong></td>
+            <td><code>average</code></td>
+            <td>2</td>
+            <td>0% <small>(0–66%)</small></td>
+            <td>3738</td>
+            <td>6.2s</td>
+            <td>57%</td>
+            <td>0</td>
+            <td><a class="play-config-btn" href="../../index.html?difficulty=very-hard&amp;seed=1001" target="_blank" rel="noopener">Play Config</a></td>
+          </tr>
+          <tr>
+            <td><strong>Insane</strong></td>
+            <td><code>average</code></td>
+            <td>2</td>
+            <td>0% <small>(0–66%)</small></td>
+            <td>3306</td>
+            <td>6.2s</td>
+            <td>39%</td>
+            <td>0</td>
+            <td><a class="play-config-btn" href="../../index.html?difficulty=insane&amp;seed=1001" target="_blank" rel="noopener">Play Config</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+    <section class="report-section">
+      <h2>1. Empirical Benchmark Sweep <span class="status-badge passed">PASS</span></h2>
+        <blockquote class="narration-quote">Welcome to the IsoMatch difficulty calibration report. A fair Playwright player matches rotated 3D polycube shapes using only visible voxel geometry and 3D rotational invariance, with human scanning latency and occasional chiral or visual slips.</blockquote>
+        <figure class="screenshot-card">
+          <figcaption>Live fair-bot 3D matching at grade-3 (seed 1001).</figcaption>
+          <img src="screenshots/01-mid-grade-3.webp" alt="Live fair-bot 3D matching at grade-3 (seed 1001)." loading="lazy" />
+          <div class="config-action-bar"><a class="play-config-btn" href="../../index.html?difficulty=grade-3&amp;seed=1001" target="_blank" rel="noopener">Play This Config</a> <button type="button" class="copy-config-btn" data-config="{&quot;difficultyId&quot;:&quot;grade-3&quot;,&quot;levelOrMode&quot;:&quot;voxels-sprint&quot;,&quot;seed&quot;:&quot;1001&quot;,&quot;url&quot;:&quot;../../index.html?difficulty=grade-3&amp;seed=1001&quot;,&quot;params&quot;:{&quot;pairs&quot;:6,&quot;cols&quot;:4,&quot;minVoxels&quot;:4,&quot;maxVoxels&quot;:4,&quot;colorMode&quot;:&quot;distinct&quot;,&quot;allowChiralDecoys&quot;:false,&quot;spinSpeed&quot;:0.45}}">Copy Config</button> <span class="param-pill">difficulty=grade-3</span> <span class="param-pill">level=voxels-sprint</span> <span class="param-pill">seed=1001</span> <span class="param-pill">pairs=6</span> <span class="param-pill">cols=4</span> <span class="param-pill">minVoxels=4</span> <span class="param-pill">maxVoxels=4</span> <span class="param-pill">colorMode=distinct</span> <span class="param-pill">allowChiralDecoys=false</span></div>
+        </figure>
+        <figure class="screenshot-card">
+          <figcaption>Live fair-bot 3D matching at grade-10 (seed 1001).</figcaption>
+          <img src="screenshots/02-mid-grade-10.webp" alt="Live fair-bot 3D matching at grade-10 (seed 1001)." loading="lazy" />
+          <div class="config-action-bar"><a class="play-config-btn" href="../../index.html?seed=1001" target="_blank" rel="noopener">Play This Config</a> <button type="button" class="copy-config-btn" data-config="{&quot;difficultyId&quot;:&quot;grade-10&quot;,&quot;levelOrMode&quot;:&quot;voxels-sprint&quot;,&quot;seed&quot;:&quot;1001&quot;,&quot;url&quot;:&quot;../../index.html?seed=1001&quot;,&quot;params&quot;:{&quot;pairs&quot;:10,&quot;cols&quot;:5,&quot;minVoxels&quot;:5,&quot;maxVoxels&quot;:7,&quot;colorMode&quot;:&quot;paired&quot;,&quot;allowChiralDecoys&quot;:false,&quot;spinSpeed&quot;:1}}">Copy Config</button> <span class="param-pill">difficulty=grade-10</span> <span class="param-pill">level=voxels-sprint</span> <span class="param-pill">seed=1001</span> <span class="param-pill">pairs=10</span> <span class="param-pill">cols=5</span> <span class="param-pill">minVoxels=5</span> <span class="param-pill">maxVoxels=7</span> <span class="param-pill">colorMode=paired</span> <span class="param-pill">allowChiralDecoys=false</span></div>
+        </figure>
+        <figure class="screenshot-card">
+          <figcaption>Live fair-bot 3D matching at insane (seed 1001).</figcaption>
+          <img src="screenshots/03-mid-insane.webp" alt="Live fair-bot 3D matching at insane (seed 1001)." loading="lazy" />
+          <div class="config-action-bar"><a class="play-config-btn" href="../../index.html?difficulty=insane&amp;seed=1001" target="_blank" rel="noopener">Play This Config</a> <button type="button" class="copy-config-btn" data-config="{&quot;difficultyId&quot;:&quot;insane&quot;,&quot;levelOrMode&quot;:&quot;voxels-sprint&quot;,&quot;seed&quot;:&quot;1001&quot;,&quot;url&quot;:&quot;../../index.html?difficulty=insane&amp;seed=1001&quot;,&quot;params&quot;:{&quot;pairs&quot;:18,&quot;cols&quot;:6,&quot;minVoxels&quot;:7,&quot;maxVoxels&quot;:8,&quot;colorMode&quot;:&quot;uniform&quot;,&quot;allowChiralDecoys&quot;:true,&quot;spinSpeed&quot;:1.45}}">Copy Config</button> <span class="param-pill">difficulty=insane</span> <span class="param-pill">level=voxels-sprint</span> <span class="param-pill">seed=1001</span> <span class="param-pill">pairs=18</span> <span class="param-pill">cols=6</span> <span class="param-pill">minVoxels=7</span> <span class="param-pill">maxVoxels=8</span> <span class="param-pill">colorMode=uniform</span> <span class="param-pill">allowChiralDecoys=true</span></div>
+        </figure>
+    </section>
+    <section class="report-section">
+      <h2>2. Difficulty Contrast Showcase <span class="status-badge passed">PASS</span></h2>
+        <blockquote class="narration-quote">At Grade 3, six distinct-color 4-voxel pairs rotate gently so young learners can build 3D mental rotation confidence.</blockquote>
+        <figure class="screenshot-card">
+          <figcaption>End-of-clip state at Grade 3.</figcaption>
+          <img src="screenshots/04-showcase-grade-3.webp" alt="End-of-clip state at Grade 3." loading="lazy" />
+          <div class="config-action-bar"><a class="play-config-btn" href="../../index.html?difficulty=grade-3&amp;seed=9001" target="_blank" rel="noopener">Play This Config</a> <button type="button" class="copy-config-btn" data-config="{&quot;difficultyId&quot;:&quot;grade-3&quot;,&quot;levelOrMode&quot;:&quot;voxels-sprint&quot;,&quot;seed&quot;:&quot;9001&quot;,&quot;url&quot;:&quot;../../index.html?difficulty=grade-3&amp;seed=9001&quot;,&quot;params&quot;:{&quot;pairs&quot;:6,&quot;cols&quot;:4,&quot;minVoxels&quot;:4,&quot;maxVoxels&quot;:4,&quot;colorMode&quot;:&quot;distinct&quot;,&quot;allowChiralDecoys&quot;:false,&quot;spinSpeed&quot;:0.45}}">Copy Config</button> <span class="param-pill">difficulty=grade-3</span> <span class="param-pill">level=voxels-sprint</span> <span class="param-pill">seed=9001</span> <span class="param-pill">pairs=6</span> <span class="param-pill">cols=4</span> <span class="param-pill">minVoxels=4</span> <span class="param-pill">maxVoxels=4</span> <span class="param-pill">colorMode=distinct</span> <span class="param-pill">allowChiralDecoys=false</span></div>
+        </figure>
+        <blockquote class="narration-quote">At Grade 10 Normal, ten paired-color 5-to-7-voxel shapes require distinguishing geometry beyond color cues.</blockquote>
+        <figure class="screenshot-card">
+          <figcaption>End-of-clip state at Grade 10 (Normal).</figcaption>
+          <img src="screenshots/05-showcase-grade-10.webp" alt="End-of-clip state at Grade 10 (Normal)." loading="lazy" />
+          <div class="config-action-bar"><a class="play-config-btn" href="../../index.html?seed=9001" target="_blank" rel="noopener">Play This Config</a> <button type="button" class="copy-config-btn" data-config="{&quot;difficultyId&quot;:&quot;grade-10&quot;,&quot;levelOrMode&quot;:&quot;voxels-sprint&quot;,&quot;seed&quot;:&quot;9001&quot;,&quot;url&quot;:&quot;../../index.html?seed=9001&quot;,&quot;params&quot;:{&quot;pairs&quot;:10,&quot;cols&quot;:5,&quot;minVoxels&quot;:5,&quot;maxVoxels&quot;:7,&quot;colorMode&quot;:&quot;paired&quot;,&quot;allowChiralDecoys&quot;:false,&quot;spinSpeed&quot;:1}}">Copy Config</button> <span class="param-pill">difficulty=grade-10</span> <span class="param-pill">level=voxels-sprint</span> <span class="param-pill">seed=9001</span> <span class="param-pill">pairs=10</span> <span class="param-pill">cols=5</span> <span class="param-pill">minVoxels=5</span> <span class="param-pill">maxVoxels=7</span> <span class="param-pill">colorMode=paired</span> <span class="param-pill">allowChiralDecoys=false</span></div>
+        </figure>
+        <blockquote class="narration-quote">At Insane difficulty, eighteen uniform-color 7-to-8-voxel shapes with mirror-image chiral decoys and brisk spin demand sharp spatial verification.</blockquote>
+        <figure class="screenshot-card">
+          <figcaption>End-of-clip state at Insane.</figcaption>
+          <img src="screenshots/06-showcase-insane.webp" alt="End-of-clip state at Insane." loading="lazy" />
+          <div class="config-action-bar"><a class="play-config-btn" href="../../index.html?difficulty=insane&amp;seed=9001" target="_blank" rel="noopener">Play This Config</a> <button type="button" class="copy-config-btn" data-config="{&quot;difficultyId&quot;:&quot;insane&quot;,&quot;levelOrMode&quot;:&quot;voxels-sprint&quot;,&quot;seed&quot;:&quot;9001&quot;,&quot;url&quot;:&quot;../../index.html?difficulty=insane&amp;seed=9001&quot;,&quot;params&quot;:{&quot;pairs&quot;:18,&quot;cols&quot;:6,&quot;minVoxels&quot;:7,&quot;maxVoxels&quot;:8,&quot;colorMode&quot;:&quot;uniform&quot;,&quot;allowChiralDecoys&quot;:true,&quot;spinSpeed&quot;:1.45}}">Copy Config</button> <span class="param-pill">difficulty=insane</span> <span class="param-pill">level=voxels-sprint</span> <span class="param-pill">seed=9001</span> <span class="param-pill">pairs=18</span> <span class="param-pill">cols=6</span> <span class="param-pill">minVoxels=7</span> <span class="param-pill">maxVoxels=8</span> <span class="param-pill">colorMode=uniform</span> <span class="param-pill">allowChiralDecoys=true</span></div>
+        </figure>
+    </section>
+    <section class="report-section">
+      <h2>3. Calibration Summary <span class="status-badge passed">PASS</span></h2>
+        <blockquote class="narration-quote">All trial statistics, difficulty curves, and clickable configuration links are captured in the companion HTML report.</blockquote>
+    </section>
+  </main>
+  <footer class="site-footer">Generated by <code>IsoMatch</code> Playwright demo suite.</footer>
+  <script>document.addEventListener("click",function(e){var b=e.target&&e.target.closest&&e.target.closest(".copy-config-btn");if(!b)return;var d=b.getAttribute("data-config")||"";if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(d).then(function(){var o=b.textContent;b.textContent="Copied!";setTimeout(function(){b.textContent=o;},1400);});}});</script>
+</body>
+</html>

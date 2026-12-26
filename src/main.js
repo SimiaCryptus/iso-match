@@ -723,3 +723,88 @@ window.__isoMatch = {
   },
   setTheme: (choice) => themeSync.setTheme(choice),
 };
+
+// Standardized read-only playtest observation adapter (visible geometry only; NO pairId leak)
+window.__cognotikPlaytest = Object.freeze({
+  version: 1,
+  gameId: 'iso-match',
+  getConfig() {
+    const s = app.session?.state;
+    const diffId = s?.diffId || app.diffId || 'grade-10';
+    const cfg = s?.config || {};
+    const params = new URLSearchParams();
+    if (diffId && diffId !== 'grade-10') params.set('difficulty', diffId);
+    if (app.family && app.family !== 'voxels') params.set('family', app.family);
+    if (app.mode && app.mode !== 'sprint') params.set('mode', app.mode);
+    if (app.classicMode) params.set('classic', '1');
+    if (s?.seed != null) params.set('seed', String(s.seed));
+    const qs = params.toString();
+    return {
+      difficultyId: diffId,
+      levelOrMode: `${app.family}-${app.mode}`,
+      seed: s?.seed != null ? String(s.seed) : undefined,
+      params: {
+        pairs: cfg.pairs,
+        cols: cfg.cols,
+        minVoxels: cfg.minVoxels,
+        maxVoxels: cfg.maxVoxels,
+        colorMode: cfg.colorMode,
+        allowChiralDecoys: Boolean(cfg.allowChiralDecoys),
+        spinSpeed: cfg.spinSpeed,
+      },
+      shareUrl: qs ? `../../index.html?${qs}` : '../../index.html',
+    };
+  },
+  getPhase() {
+    const s = app.session?.state;
+    if (!s) return 'title';
+    if (s.finished) {
+      if (s.mode === 'blitz' && s.matchedPairs < s.pairCount && s.boardsCleared === 0) return 'lost';
+      return 'won';
+    }
+    if (!helpModal.hidden) return 'paused';
+    return 'playing';
+  },
+  getMetrics() {
+    const s = app.session?.state;
+    const pairs = s?.pairCount ?? 1;
+    const matched = s?.matchedPairs ?? 0;
+    const progress = s?.finished ? 1 : Math.max(0, Math.min(1, matched / Math.max(1, pairs)));
+    return {
+      score: s?.score ?? 0,
+      elapsedMs: Math.round(s?.elapsedMs ?? 0),
+      moves: (s?.totalPairsCleared ?? matched) + (s?.misses ?? 0),
+      progress,
+      mistakes: s?.misses ?? 0,
+      custom: {
+        matchedPairs: matched,
+        pairCount: pairs,
+        maxStreak: s?.maxStreak ?? 0,
+        boardsCleared: s?.boardsCleared ?? 0,
+      },
+    };
+  },
+  getVisibleState() {
+    const s = app.session?.state;
+    const tiles = (s?.tiles ?? []).map((t, index) => {
+      const fig = t.figure || {};
+      return {
+        index,
+        matched: Boolean(t.matched),
+        selected: s.selectedIndex === index,
+        family: fig.family || 'voxels',
+        colorIndex: fig.palette?.name ?? fig.colorIndex ?? '',
+        voxels: Array.isArray(fig.cells) ? fig.cells.map((v) => [v[0], v[1], v[2]]) : null,
+        kind: fig.kind ?? null,
+      };
+    });
+    return {
+      family: s?.family ?? app.family,
+      mode: s?.mode ?? app.mode,
+      cols: s?.cols ?? 4,
+      pairCount: s?.pairCount ?? 0,
+      selectedIndex: s?.selectedIndex ?? null,
+      tiles,
+    };
+  },
+});
